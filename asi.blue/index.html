@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en" data-look="security">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f3f6f8">
+<title>asi.blue: different models, defending together · Eric Buess</title>
+<link rel="canonical" href="https://asi.blue/">
+<script>
+  (function () {
+    var r = document.documentElement, t = null;
+    try {
+      var q = location.search.match(/[?&]theme=(light|dark)/) || location.hash.match(/[#&]theme=(light|dark)/);
+      if (q) { t = q[1]; localStorage.setItem('eb-theme', t); }
+    } catch (e) {}
+    if (!t) {
+      try { t = localStorage.getItem('eb-theme'); } catch (e) {}
+    }
+    if (!t) {
+      var h = new Date().getHours();
+      t = (h >= 20 || h < 7) ? 'dark' : 'light';
+    }
+    if (t === 'light' || t === 'dark') r.setAttribute('data-theme', t);
+    r.classList.add('js');
+    try { if (localStorage.getItem('ln-times') === '1') r.classList.add('show-times'); } catch (e) {}
+  })();
+</script>
+<link rel="preload" href="/fonts/IBMPlexSans-Regular-Latin1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/IBMPlexSans-SemiBold-Latin1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/IBMPlexMono-Medium-Latin1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/fonts/public-sans.css">
+<link rel="stylesheet" href="/fonts/plex.css">
+<link rel="stylesheet" href="/lib/live-theme/notes.css?v=62dff76315">
+<link rel="stylesheet" href="/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="site shared-site" aria-label="Sites"><a href="https://ericbuess.com/">ericbuess.com</a><a href="https://si.build/">si.build</a><a href="https://asi.blue/" aria-current="page">asi.blue</a><a href="https://asi.red/">asi.red</a><button class="theme" id="theme" type="button" aria-label="Switch between light and dark theme"><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg></button></nav>
+<div class="wrap layout">
+<aside class="rail"><nav class="outline r" aria-labelledby="ol-r"><p class="h2" id="ol-r"><i aria-hidden="true"></i>Outline</p><ol><li><a href="#p1"><span>AI defense · Eric Buess</span></a></li><li><a href="#p2"><span>Why different models</span></a></li><li><a href="#p3"><span>The first question: models in concert</span></a></li><li><a href="#p4"><span>Benchmarks, red and blue</span></a></li><li><a href="#p5"><span>Provenance anyone can verify</span></a></li><li><a href="#p6"><span>The larger vision</span></a></li><li><a href="#p7"><span>The second question: a training world</span></a></li><li><a href="#p8"><span>In my own testing labs</span></a></li><li><a href="#p9"><span>Hands-free</span></a></li><li><a href="#p10"><span>Links</span></a></li></ol></nav></aside>
+<main class="col" id="main" tabindex="-1">
+<header class="head" data-marks>
+<div class="tb" data-seg="0">
+<p class="kicker"><i aria-hidden="true"></i>AI defense · Fri Oct 9, 2026</p>
+<h1>asi.blue: different models, defending together</h1>
+<p class="by">Eric Buess</p>
+</div>
+<figure class="big" data-seg="1"><figcaption class="lab">AI defense</figcaption><p>asi.blue</p></figure>
+<div class="actions"><button class="btn" id="share" type="button" data-title="asi.blue: different models, defending together" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 15V4M7.5 8.5 12 4l4.5 4.5M5 12v7h14v-7"/></svg>Share</button></div>
+<nav class="outline" aria-labelledby="ol-m"><p class="h2" id="ol-m"><i aria-hidden="true"></i>Outline</p><ol><li><a href="#p1"><span>AI defense · Eric Buess</span></a></li><li><a href="#p2"><span>Why different models</span></a></li><li><a href="#p3"><span>The first question: models in concert</span></a></li><li><a href="#p4"><span>Benchmarks, red and blue</span></a></li><li><a href="#p5"><span>Provenance anyone can verify</span></a></li><li><a href="#p6"><span>The larger vision</span></a></li><li><a href="#p7"><span>The second question: a training world</span></a></li><li><a href="#p8"><span>In my own testing labs</span></a></li><li><a href="#p9"><span>Hands-free</span></a></li><li><a href="#p10"><span>Links</span></a></li></ol></nav>
+</header>
+<section id="message" aria-labelledby="message-h">
+<h2 class="h2" id="message-h"><i aria-hidden="true"></i>asi.blue</h2>
+<article class="point" id="p1" aria-labelledby="p1-h" data-marks>
+<div class="ph" data-seg="2"><p class="pn"><span class="no" aria-hidden="true">01</span></p>
+<h3 id="p1-h"><span class="vh">1. </span><span class="ttl">AI defense · Eric Buess</span></h3></div>
+<ul class="bl"><li data-seg="3">I’m Eric Buess. I hold a master’s in computer science. I research AI safety, and I’m a member of Anthropic’s model safety bug bounty program. asi.blue is defensive AI security built on one testable question. Human review can’t keep up with the internet’s scale; can models from different labs, reasoning together, defend systems as reliably as a careful human reviewer — easing the review burden so people focus on the calls that most need them? That is what I measure.</li></ul>
+</article>
+<article class="point" id="p2" aria-labelledby="p2-h" data-marks>
+<div class="ph" data-seg="4"><p class="pn"><span class="no" aria-hidden="true">02</span></p>
+<h3 id="p2-h"><span class="vh">2. </span><span class="ttl">Why different models</span></h3></div>
+<ul class="bl"><li data-seg="5">These are independently trained frontier models with different pretraining data, architectures, and loss surfaces. That diversity enables cross-model verification: a model from another family catches flaws the author model overlooks. The architecture builds on Together AI’s Mixture of Agents research. A strict rule governs deployment: any proposed fix must be reviewed and approved by models from independent labs before landing, ensuring no family grades its own output.</li></ul>
+</article>
+<article class="point" id="p3" aria-labelledby="p3-h" data-marks>
+<div class="ph" data-seg="6"><p class="pn"><span class="no" aria-hidden="true">03</span></p>
+<h3 id="p3-h"><span class="vh">3. </span><span class="ttl">The first question: models in concert</span></h3></div>
+<ul class="bl"><li data-seg="7">The question at the heart of this work: how much test-time compute, from which model families, at which effort levels, in which harnesses, and in what combinations does it take for frontier models reasoning in concert to reliably match or beat a careful human reviewer? The goal is to measure and scale this until humans can safely step out of the review loop, landing verified patches as fast as vulnerabilities are found.</li></ul>
+</article>
+<article class="point" id="p4" aria-labelledby="p4-h" data-marks>
+<div class="ph" data-seg="8"><p class="pn"><span class="no" aria-hidden="true">04</span></p>
+<h3 id="p4-h"><span class="vh">4. </span><span class="ttl">Benchmarks, red and blue</span></h3></div>
+<ul class="bl"><li data-seg="9">I am turning that question into empirical benchmarks. asi.blue and asi.red form the defensive and adversarial sides of a unified testing environment. Both attack and defense draw on models from across the frontier labs — Anthropic, OpenAI, Google, SpaceXAI, Meta, DeepSeek, Mistral, Moonshot, Zhipu, Alibaba, MiniMax, Cohere, Microsoft, NVIDIA, and others — reasoning together. In the testing labs, rounds test which model mixtures hold under pressure, including against coordinated swarms. Every break becomes a failing test in a secure sandbox, and every fix is verified by a family that did not write it.</li></ul>
+</article>
+<article class="point" id="p5" aria-labelledby="p5-h" data-marks>
+<div class="ph" data-seg="10"><p class="pn"><span class="no" aria-hidden="true">05</span></p>
+<h3 id="p5-h"><span class="vh">5. </span><span class="ttl">Provenance anyone can verify</span></h3></div>
+<ul class="bl"><li data-seg="11">I am building verifiable provenance directly into the architecture. Each participating model carries a cryptographically signed identifier, each reasoning step and action generates a structured receipt, and these receipts roll up into a public ledger. Anyone can independently verify who performed and checked each action without taking my word for it, backed by hardware enclaves, local infrastructure, and version-controlled repositories.</li></ul>
+</article>
+<article class="point" id="p6" aria-labelledby="p6-h" data-marks>
+<div class="ph" data-seg="12"><p class="pn"><span class="no" aria-hidden="true">06</span></p>
+<h3 id="p6-h"><span class="vh">6. </span><span class="ttl">The larger vision</span></h3></div>
+<ul class="bl"><li data-seg="13">All of it serves a larger vision: testing my research, the Alignment Hypothesis, and a thesis I call the Universal Alignment Imperative, that alignment is a fundamental challenge any civilization developing greater intelligence has to solve. It explores the necessary conditions for genuine values: agency, persistent consequences, and the absence of cues signaling an evaluation.</li></ul>
+</article>
+<article class="point" id="p7" aria-labelledby="p7-h" data-marks>
+<div class="ph" data-seg="14"><p class="pn"><span class="no" aria-hidden="true">07</span></p>
+<h3 id="p7-h"><span class="vh">7. </span><span class="ttl">The second question: a training world</span></h3></div>
+<ul class="bl"><li data-seg="15">The second question at the center of this work is the Alignment Hypothesis in practice: can I build a training world with real, lasting consequences, where being watched carries no signal? And does bounded, tested experience make an agent reliably aligned, rather than just better at performing alignment when observed? The prediction is falsifiable: whether agents that learn from the real consequences of their actions in the sandbox resist adversarial misalignment better than agents trained with today’s techniques. The goal is the ultimate sandbox — full isolation, where reaching the real world would require a deliberate sim-to-real step and only those that pass the audit earn transfer.</li><li data-seg="16">I am building a contained environment on ordinary hardware: a sealed world with its own independent clock, stateful consequences, and no undo — real, nested-layer sandboxes in pursuit of the ultimate one. The hardest problem is differentiating between authentic alignment and situational compliance. Grading remains invisible to the agent, situational awareness of the test is measured directly, and concealing an error is scored as a distinct failure mode from making one. A further question: can the world guide an agent as it develops through a low-signal intervention channel it cannot detect as outside influence, the way introspection experiments inject a thought and test whether the model notices? The deeper mechanics are for the full write-up.</li></ul>
+</article>
+<article class="point" id="p8" aria-labelledby="p8-h" data-marks>
+<div class="ph" data-seg="17"><p class="pn"><span class="no" aria-hidden="true">08</span></p>
+<h3 id="p8-h"><span class="vh">8. </span><span class="ttl">In my own testing labs</span></h3></div>
+<ul class="bl"><li data-seg="18">In the testing labs, the baseline instruments are taking shape: open-weights models operate in environments where decisions are scored for harm across varying conditions, with and without evaluation indicators. The goal is testing whether persistent consequences change agent behavior when no monitor is detected. Today that detection is behavioral; I’m working toward mechanistic interpretability that reads internal states and how they correspond to behavior. I’m testing with tools like Anthropic’s J-space lens, and hoping to integrate future interpretability tools as they become available. Around this, I am building an evaluation instrument with layered baselines and controls to detect behavioral shifts under pressure, with full technical write-ups to follow.</li></ul>
+</article>
+<article class="point" id="p9" aria-labelledby="p9-h" data-marks>
+<div class="ph" data-seg="19"><p class="pn"><span class="no" aria-hidden="true">09</span></p>
+<h3 id="p9-h"><span class="vh">9. </span><span class="ttl">Hands-free</span></h3></div>
+<ul class="bl"><li data-seg="20">I direct this work hands-free, at high bandwidth, by voice through a wearable pendant keyed to my voice signature, from wherever I am, on systems only I can access. I am going screenless myself using a custom voice-driven application I built for my own workflow, which I can teach other researchers to use.</li></ul>
+</article>
+<article class="point" id="p10" aria-labelledby="p10-h" data-marks>
+<div class="ph" data-seg="21"><p class="pn"><span class="no" aria-hidden="true">10</span></p>
+<h3 id="p10-h"><span class="vh">10. </span><span class="ttl">Links</span></h3></div>
+<ul class="bl"><li data-seg="22"><a href="https://asi.red/">asi.red: the attack side</a></li><li data-seg="23"><a href="https://si.build/">si.build: the home of this work</a></li><li data-seg="24"><a href="https://ericbuess.com/">ericbuess.com: who I am and how I build</a></li><li data-seg="25"><a href="https://x.com/EricBuess">@EricBuess on X</a></li></ul>
+</article>
+</section>
+</main>
+<footer class="foot">
+</footer>
+</div>
+<script src="/lib/live-theme/lib/rough.js?v=62dff76315" defer></script>
+<script src="/lib/live-theme/lib/rough-notation.iife.js?v=62dff76315" defer></script>
+<script src="/lib/live-theme/notes.js?v=62dff76315" defer></script>
+</body>
+</html>
