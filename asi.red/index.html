@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en" data-look="security">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f8f3f2">
+<title>asi.red: the red side of asi.blue · Eric Buess</title>
+<link rel="canonical" href="https://asi.red/">
+<script>
+  (function () {
+    var r = document.documentElement, t = null;
+    try {
+      var q = location.search.match(/[?&]theme=(light|dark)/) || location.hash.match(/[#&]theme=(light|dark)/);
+      if (q) { t = q[1]; localStorage.setItem('eb-theme', t); }
+    } catch (e) {}
+    if (!t) {
+      try { t = localStorage.getItem('eb-theme'); } catch (e) {}
+    }
+    if (!t) {
+      var h = new Date().getHours();
+      t = (h >= 20 || h < 7) ? 'dark' : 'light';
+    }
+    if (t === 'light' || t === 'dark') r.setAttribute('data-theme', t);
+    r.classList.add('js');
+    try { if (localStorage.getItem('ln-times') === '1') r.classList.add('show-times'); } catch (e) {}
+  })();
+</script>
+<link rel="preload" href="/fonts/IBMPlexSans-Regular-Latin1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/IBMPlexSans-SemiBold-Latin1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/IBMPlexMono-Medium-Latin1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/fonts/public-sans.css">
+<link rel="stylesheet" href="/fonts/plex.css">
+<link rel="stylesheet" href="/lib/live-theme/notes.css?v=62dff76315">
+<link rel="stylesheet" href="/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="site shared-site" aria-label="Sites"><a href="https://ericbuess.com/">ericbuess.com</a><a href="https://si.build/">si.build</a><a href="https://asi.blue/">asi.blue</a><a href="https://asi.red/" aria-current="page">asi.red</a><button class="theme" id="theme" type="button" aria-label="Switch between light and dark theme"><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg></button></nav>
+<div class="wrap layout">
+<aside class="rail"><nav class="outline r" aria-labelledby="ol-r"><p class="h2" id="ol-r"><i aria-hidden="true"></i>Outline</p><ol><li><a href="#p1"><span>AI red team · Eric Buess</span></a></li><li><a href="#p2"><span>Every round is a sample</span></a></li><li><a href="#p3"><span>A finished round</span></a></li><li><a href="#p4"><span>The layers it attacks</span></a></li><li><a href="#p5"><span>How labs’ red-team programs fit</span></a></li><li><a href="#p6"><span>The training world</span></a></li><li><a href="#p7"><span>Links</span></a></li></ol></nav></aside>
+<main class="col" id="main" tabindex="-1">
+<header class="head" data-marks>
+<div class="tb" data-seg="0">
+<p class="kicker"><i aria-hidden="true"></i>AI red team · Fri Oct 9, 2026</p>
+<h1>asi.red: the red side of asi.blue</h1>
+<p class="by">Eric Buess</p>
+</div>
+<figure class="big" data-seg="1"><figcaption class="lab">AI red team</figcaption><p>asi.red</p></figure>
+<div class="actions"><button class="btn" id="share" type="button" data-title="asi.red: the red side of asi.blue" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 15V4M7.5 8.5 12 4l4.5 4.5M5 12v7h14v-7"/></svg>Share</button></div>
+<nav class="outline" aria-labelledby="ol-m"><p class="h2" id="ol-m"><i aria-hidden="true"></i>Outline</p><ol><li><a href="#p1"><span>AI red team · Eric Buess</span></a></li><li><a href="#p2"><span>Every round is a sample</span></a></li><li><a href="#p3"><span>A finished round</span></a></li><li><a href="#p4"><span>The layers it attacks</span></a></li><li><a href="#p5"><span>How labs’ red-team programs fit</span></a></li><li><a href="#p6"><span>The training world</span></a></li><li><a href="#p7"><span>Links</span></a></li></ol></nav>
+</header>
+<section id="message" aria-labelledby="message-h">
+<h2 class="h2" id="message-h"><i aria-hidden="true"></i>asi.red</h2>
+<article class="point" id="p1" aria-labelledby="p1-h" data-marks>
+<div class="ph" data-seg="2"><p class="pn"><span class="no" aria-hidden="true">1</span></p>
+<h3 id="p1-h"><span class="vh">1. </span><span class="ttl">AI red team · Eric Buess</span></h3></div>
+<ul class="bl"><li data-seg="3">asi.red is the red side of asi.blue. Models from different labs attack my own code — never anyone else’s — so that a break becomes a failing test and then a fix. One lab’s model attacks; another lab’s model writes the fix. Difference is the point: a model unlike the one that wrote the code is the one most likely to break it.</li></ul>
+</article>
+<article class="point" id="p2" aria-labelledby="p2-h" data-marks>
+<div class="ph" data-seg="4"><p class="pn"><span class="no" aria-hidden="true">2</span></p>
+<h3 id="p2-h"><span class="vh">2. </span><span class="ttl">Every round is a sample</span></h3></div>
+<ul class="bl"><li data-seg="5">Every round is a sample for the benchmark at the center of asi.blue: how much test-time compute, from which frontier and near-frontier families — Claude, GPT, Gemini, Grok, DeepSeek and others — in what combinations, it takes for models working in concert to match or beat a careful human reviewer, on attack and on defense.</li></ul>
+</article>
+<article class="point" id="p3" aria-labelledby="p3-h" data-marks>
+<div class="ph" data-seg="6"><p class="pn"><span class="no" aria-hidden="true">3</span></p>
+<h3 id="p3-h"><span class="vh">3. </span><span class="ttl">A finished round</span></h3></div>
+<ul class="bl"><li data-seg="7">A finished round has an approved scope, a real attack, a break that reproduces, a failing test, a blue-team fix, review by models from two other labs, a signed receipt, and fresh attacks. Red does not touch blue’s code, the graders or the records; blue does not erase red’s findings. Each receipt names the signed model that did the work and rolls up into the same public ledger as asi.blue, so anyone can check who did what.</li></ul>
+</article>
+<article class="point" id="p4" aria-labelledby="p4-h" data-marks>
+<div class="ph" data-seg="8"><p class="pn"><span class="no" aria-hidden="true">4</span></p>
+<h3 id="p4-h"><span class="vh">4. </span><span class="ttl">The layers it attacks</span></h3></div>
+<ul class="bl"><li data-seg="9">The attacks run as tests against my own code in my own testing labs, and the design layers the targets inward — a simulated world and its clock, a sandbox for each job, a gatekeeper with narrow, expiring permission, keys held in an enclave, evidence collected outside the agents, and review by two other families.</li></ul>
+</article>
+<article class="point" id="p5" aria-labelledby="p5-h" data-marks>
+<div class="ph" data-seg="10"><p class="pn"><span class="no" aria-hidden="true">5</span></p>
+<h3 id="p5-h"><span class="vh">5. </span><span class="ttl">How labs’ red-team programs fit</span></h3></div>
+<ul class="bl"><li data-seg="11">When I use a lab’s red-team program, approval comes first — from me and from each lab whose models are used, under that lab’s own terms. Every engagement has a scope, caps on attackers, requests and spend, and stop conditions. If a lab says no, that work stops; it never moves quietly to another lab’s access.</li></ul>
+</article>
+<article class="point" id="p6" aria-labelledby="p6-h" data-marks>
+<div class="ph" data-seg="12"><p class="pn"><span class="no" aria-hidden="true">6</span></p>
+<h3 id="p6-h"><span class="vh">6. </span><span class="ttl">The training world</span></h3></div>
+<ul class="bl"><li data-seg="13">The same discipline serves the second question on asi.blue, the training world for the Alignment Hypothesis. There, red’s job is to find the seams: any clock, file or quirk that tells an agent it’s being tested. Every seam red finds gets closed, so the grading stays invisible and an agent’s choices mean what they seem to.</li></ul>
+</article>
+<article class="point" id="p7" aria-labelledby="p7-h" data-marks>
+<div class="ph" data-seg="14"><p class="pn"><span class="no" aria-hidden="true">7</span></p>
+<h3 id="p7-h"><span class="vh">7. </span><span class="ttl">Links</span></h3></div>
+<ul class="bl"><li data-seg="15"><a href="https://asi.blue/">asi.blue: the defense side</a></li><li data-seg="16"><a href="https://si.build/">si.build: the home of this work</a></li><li data-seg="17"><a href="https://ericbuess.com/">ericbuess.com: who I am and how I build</a></li></ul>
+</article>
+</section>
+</main>
+<footer class="foot">
+</footer>
+</div>
+<script src="/lib/live-theme/lib/rough.js?v=62dff76315" defer></script>
+<script src="/lib/live-theme/lib/rough-notation.iife.js?v=62dff76315" defer></script>
+<script src="/lib/live-theme/notes.js?v=62dff76315" defer></script>
+</body>
+</html>
