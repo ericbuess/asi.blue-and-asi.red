@@ -55,22 +55,22 @@
 <article class="point" id="p1" aria-labelledby="p1-h" data-marks>
 <div class="ph" data-seg="2"><p class="pn"><span class="no" aria-hidden="true">01</span></p>
 <h3 id="p1-h"><span class="vh">1. </span><span class="ttl">AI red team · Eric Buess</span></h3></div>
-<ul class="bl"><li data-seg="3">asi.red is the red side of asi.blue. Models from different labs attack code in a secure sandbox, so that a break becomes a failing test and then a fix. Model diversity is essential: a model unlike the one that authored the code is best equipped to expose blind spots and break assumptions.</li></ul>
+<ul class="bl"><li data-seg="3">asi.red is the red side of asi.blue. Models from different labs attack code in a secure sandbox, so that a break becomes a failing test and then a fix. It’s built to test a hypothesis: that a model unlike the one that wrote the code is best equipped to expose its blind spots and break its assumptions.</li></ul>
 </article>
 <article class="point" id="p2" aria-labelledby="p2-h" data-marks>
 <div class="ph" data-seg="4"><p class="pn"><span class="no" aria-hidden="true">02</span></p>
 <h3 id="p2-h"><span class="vh">2. </span><span class="ttl">Every round is a sample</span></h3></div>
-<ul class="bl"><li data-seg="5">Every round is a sample for the benchmark at the center of asi.blue: quantifying how much test-time compute, from which frontier and near-frontier families (including Claude, GPT, Gemini, Grok, and DeepSeek), and in what combinations, it takes for multi-model ensembles to match or beat a careful human reviewer on both attack and defense.</li></ul>
+<ul class="bl"><li data-seg="5">Every round is a sample for the benchmark at the center of asi.blue: quantifying how much test-time compute, from which frontier and near-frontier families (Claude, GPT, Gemini, Grok, DeepSeek, Muse, and others), at which effort levels, in which harnesses, and in what combinations, it takes for multi-model ensembles to match or beat a careful human reviewer on both attack and defense.</li></ul>
 </article>
 <article class="point" id="p3" aria-labelledby="p3-h" data-marks>
 <div class="ph" data-seg="6"><p class="pn"><span class="no" aria-hidden="true">03</span></p>
 <h3 id="p3-h"><span class="vh">3. </span><span class="ttl">A finished round</span></h3></div>
-<ul class="bl"><li data-seg="7">A finished round has an approved scope, an adversarial attack, a reproducible break, a failing test, a blue-team fix, review by models from two independent labs, a signed receipt, and fresh follow-on attacks. Red does not touch blue’s code, the graders, or the audit records; blue does not erase red’s findings. I am building per-action receipts that identify the signed model responsible for each action and roll up into the shared public ledger.</li></ul>
+<ul class="bl"><li data-seg="7">A finished round has an approved scope, an adversarial attack, a reproducible break, a failing test, a blue-team fix, review by models from at least two independent labs, a signed receipt, and fresh follow-on attacks. Red does not touch blue’s code, the graders, or the audit records; blue does not erase red’s findings. I am building per-action receipts that identify the signed model responsible for each action and roll up into the shared public ledger.</li></ul>
 </article>
 <article class="point" id="p4" aria-labelledby="p4-h" data-marks>
 <div class="ph" data-seg="8"><p class="pn"><span class="no" aria-hidden="true">04</span></p>
 <h3 id="p4-h"><span class="vh">4. </span><span class="ttl">The layers it attacks</span></h3></div>
-<ul class="bl"><li data-seg="9">The attacks run as tests against code in a secure sandbox within my own testing labs. The architecture layers defense inward: a simulated world and its clock, dedicated isolation for each task, a gatekeeper issuing narrow, expiring permissions, cryptographic keys held in hardware enclaves, evidence collected out-of-band beyond agent reach, and mandatory sign-off from two independent model families.</li></ul>
+<ul class="bl"><li data-seg="9">The attacks run as tests against code in isolated test sandboxes. The architecture layers defense inward: a simulated world and its clock, dedicated isolation for each task, a gatekeeper issuing narrow, expiring permissions, cryptographic keys held in hardware enclaves, evidence collected out-of-band beyond agent reach, and mandatory sign-off from at least two independent model families.</li></ul>
 </article>
 <article class="point" id="p5" aria-labelledby="p5-h" data-marks>
 <div class="ph" data-seg="10"><p class="pn"><span class="no" aria-hidden="true">05</span></p>
