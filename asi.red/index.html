@@ -53,37 +53,37 @@
 <section id="message" aria-labelledby="message-h">
 <h2 class="h2" id="message-h"><i aria-hidden="true"></i>asi.red</h2>
 <article class="point" id="p1" aria-labelledby="p1-h" data-marks>
-<div class="ph" data-seg="2"><p class="pn"><span class="no" aria-hidden="true">1</span></p>
+<div class="ph" data-seg="2"><p class="pn"><span class="no" aria-hidden="true">01</span></p>
 <h3 id="p1-h"><span class="vh">1. </span><span class="ttl">AI red team · Eric Buess</span></h3></div>
-<ul class="bl"><li data-seg="3">asi.red is the red side of asi.blue. Models from different labs attack my own code — never anyone else’s — so that a break becomes a failing test and then a fix. One lab’s model attacks; another lab’s model writes the fix. Difference is the point: a model unlike the one that wrote the code is the one most likely to break it.</li></ul>
+<ul class="bl"><li data-seg="3">asi.red is the red side of asi.blue. Models from different labs attack code in a secure sandbox, so that a break becomes a failing test and then a fix. Model diversity is essential: a model unlike the one that authored the code is best equipped to expose blind spots and break assumptions.</li></ul>
 </article>
 <article class="point" id="p2" aria-labelledby="p2-h" data-marks>
-<div class="ph" data-seg="4"><p class="pn"><span class="no" aria-hidden="true">2</span></p>
+<div class="ph" data-seg="4"><p class="pn"><span class="no" aria-hidden="true">02</span></p>
 <h3 id="p2-h"><span class="vh">2. </span><span class="ttl">Every round is a sample</span></h3></div>
-<ul class="bl"><li data-seg="5">Every round is a sample for the benchmark at the center of asi.blue: how much test-time compute, from which frontier and near-frontier families — Claude, GPT, Gemini, Grok, DeepSeek and others — in what combinations, it takes for models working in concert to match or beat a careful human reviewer, on attack and on defense.</li></ul>
+<ul class="bl"><li data-seg="5">Every round is a sample for the benchmark at the center of asi.blue: quantifying how much test-time compute, from which frontier and near-frontier families (including Claude, GPT, Gemini, Grok, and DeepSeek), and in what combinations, it takes for multi-model ensembles to match or beat a careful human reviewer on both attack and defense.</li></ul>
 </article>
 <article class="point" id="p3" aria-labelledby="p3-h" data-marks>
-<div class="ph" data-seg="6"><p class="pn"><span class="no" aria-hidden="true">3</span></p>
+<div class="ph" data-seg="6"><p class="pn"><span class="no" aria-hidden="true">03</span></p>
 <h3 id="p3-h"><span class="vh">3. </span><span class="ttl">A finished round</span></h3></div>
-<ul class="bl"><li data-seg="7">A finished round has an approved scope, a real attack, a break that reproduces, a failing test, a blue-team fix, review by models from two other labs, a signed receipt, and fresh attacks. Red does not touch blue’s code, the graders or the records; blue does not erase red’s findings. Those receipts are being built to name the signed model that did the work and to roll up into the same public ledger as asi.blue.</li></ul>
+<ul class="bl"><li data-seg="7">A finished round has an approved scope, an adversarial attack, a reproducible break, a failing test, a blue-team fix, review by models from two independent labs, a signed receipt, and fresh follow-on attacks. Red does not touch blue’s code, the graders, or the audit records; blue does not erase red’s findings. I am building per-action receipts that identify the signed model responsible for each action and roll up into the shared public ledger.</li></ul>
 </article>
 <article class="point" id="p4" aria-labelledby="p4-h" data-marks>
-<div class="ph" data-seg="8"><p class="pn"><span class="no" aria-hidden="true">4</span></p>
+<div class="ph" data-seg="8"><p class="pn"><span class="no" aria-hidden="true">04</span></p>
 <h3 id="p4-h"><span class="vh">4. </span><span class="ttl">The layers it attacks</span></h3></div>
-<ul class="bl"><li data-seg="9">The attacks run as tests against my own code in my own testing labs, and the design layers the targets inward — a simulated world and its clock, a sandbox for each job, a gatekeeper with narrow, expiring permission, keys held in an enclave, evidence collected outside the agents, and review by two other families.</li></ul>
+<ul class="bl"><li data-seg="9">The attacks run as tests against code in a secure sandbox within my own testing labs. The architecture layers defense inward: a simulated world and its clock, dedicated isolation for each task, a gatekeeper issuing narrow, expiring permissions, cryptographic keys held in hardware enclaves, evidence collected out-of-band beyond agent reach, and mandatory sign-off from two independent model families.</li></ul>
 </article>
 <article class="point" id="p5" aria-labelledby="p5-h" data-marks>
-<div class="ph" data-seg="10"><p class="pn"><span class="no" aria-hidden="true">5</span></p>
+<div class="ph" data-seg="10"><p class="pn"><span class="no" aria-hidden="true">05</span></p>
 <h3 id="p5-h"><span class="vh">5. </span><span class="ttl">How labs’ red-team programs fit</span></h3></div>
-<ul class="bl"><li data-seg="11">When I use a lab’s red-team program, approval comes first — from me and from each lab whose models are used, under that lab’s own terms. Every engagement has a scope, caps on attackers, requests and spend, and stop conditions. If a lab says no, that work stops; it never moves quietly to another lab’s access.</li></ul>
+<ul class="bl"><li data-seg="11">When utilizing provider red-team access, authorization comes first under each participating lab’s documented terms. Every engagement operates within defined boundaries: strict request rates, capped compute budgets, scoped targets, and predefined halt triggers.</li></ul>
 </article>
 <article class="point" id="p6" aria-labelledby="p6-h" data-marks>
-<div class="ph" data-seg="12"><p class="pn"><span class="no" aria-hidden="true">6</span></p>
+<div class="ph" data-seg="12"><p class="pn"><span class="no" aria-hidden="true">06</span></p>
 <h3 id="p6-h"><span class="vh">6. </span><span class="ttl">The training world</span></h3></div>
-<ul class="bl"><li data-seg="13">The same discipline serves the second question on asi.blue, the training world for the Alignment Hypothesis. There, red’s job is to find the seams: any clock, file or quirk that tells an agent it’s being tested. Every seam red finds gets closed, so the grading stays invisible and an agent’s choices mean what they seem to.</li></ul>
+<ul class="bl"><li data-seg="13">The same adversarial discipline serves the second question on asi.blue: the training world for the Alignment Hypothesis. Here, red’s role is identifying seams: any clock drift, filesystem artifact, or environment cue that reveals to an agent that it is being evaluated. Every seam red discovers is eliminated, keeping grading invisible so that agent actions reflect genuine decisions rather than test awareness.</li></ul>
 </article>
 <article class="point" id="p7" aria-labelledby="p7-h" data-marks>
-<div class="ph" data-seg="14"><p class="pn"><span class="no" aria-hidden="true">7</span></p>
+<div class="ph" data-seg="14"><p class="pn"><span class="no" aria-hidden="true">07</span></p>
 <h3 id="p7-h"><span class="vh">7. </span><span class="ttl">Links</span></h3></div>
 <ul class="bl"><li data-seg="15"><a href="https://asi.blue/">asi.blue: the defense side</a></li><li data-seg="16"><a href="https://si.build/">si.build: the home of this work</a></li><li data-seg="17"><a href="https://ericbuess.com/">ericbuess.com: who I am and how I build</a></li></ul>
 </article>
