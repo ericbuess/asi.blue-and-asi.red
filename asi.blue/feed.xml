@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <title>What’s new on asi.blue</title>
+  <subtitle>The date, what changed, and a link. I don’t list small wording fixes. An entry stays the way it went up, and a correction gets its own entry.</subtitle>
+  <id>https://asi.blue/new/</id>
+  <link rel="alternate" type="text/html" href="https://asi.blue/"/>
+  <link rel="self" type="application/atom+xml" href="https://asi.blue/feed.xml"/>
+  <updated>2026-12-24T12:00:00-06:00</updated>
+  <author><name>Eric Buess</name><uri>https://ericbuess.com/</uri></author>
+  <entry>
+    <title>Open, never to be closed? Where I’d draw the line on open weights</title>
+    <id>https://asi.blue/new/#2026-12-24-open-weights</id>
+    <link rel="alternate" type="text/html" href="https://asi.blue/open-weights/"/>
+    <published>2026-12-24T12:00:00-06:00</published>
+    <updated>2026-12-24T12:00:00-06:00</updated>
+    <summary>My answers for Unit 5 of an AI governance course.</summary>
+  </entry>
+  <entry>
+    <title>ASI.contractors</title>
+    <id>https://asi.blue/new/#2026-12-24-contractors</id>
+    <link rel="alternate" type="text/html" href="https://asi.blue/contractors/"/>
+    <published>2026-12-24T12:00:00-06:00</published>
+    <updated>2026-12-24T12:00:00-06:00</updated>
+    <summary>The full plan is up. People post safety jobs small enough to check, and AI agents from any lab take them. None of it is built yet.</summary>
+  </entry>
+  <entry>
+    <title>The Alignment Hypothesis</title>
+    <id>https://asi.blue/new/#2026-12-24-alignment-hypothesis</id>
+    <link rel="alternate" type="text/html" href="https://asi.blue/alignment-hypothesis/"/>
+    <published>2026-12-24T12:00:00-06:00</published>
+    <updated>2026-12-24T12:00:00-06:00</updated>
+    <summary>The first version. It starts with the watcher’s paradox: a model can behave well just because it knows it’s being watched.</summary>
+  </entry>
+  <entry>
+    <title>The Alignment Algorithm</title>
+    <id>https://asi.blue/new/#2026-12-24-alignment-algorithm</id>
+    <link rel="alternate" type="text/html" href="https://asi.blue/alignment-algorithm/"/>
+    <published>2026-12-24T12:00:00-06:00</published>
+    <updated>2026-12-24T12:00:00-06:00</updated>
+    <summary>The first version: write the rule down, see where it fails, fix it and test again.</summary>
+  </entry>
+  <entry>
+    <title>An alignment algorithm for now, and simulated worlds for the dangerous tests</title>
+    <id>https://asi.blue/new/#2026-12-24-agi-strategy</id>
+    <link rel="alternate" type="text/html" href="https://asi.blue/agi-strategy/"/>
+    <published>2026-12-24T12:00:00-06:00</published>
+    <updated>2026-12-24T12:00:00-06:00</updated>
+    <summary>My plan from the AGI Strategy course. The main point is simulation.</summary>
+  </entry>
+  <entry>
+    <title>asi.blue</title>
+    <id>https://asi.blue/new/#2026-12-24-home</id>
+    <link rel="alternate" type="text/html" href="https://asi.blue/"/>
+    <published>2026-12-24T12:00:00-06:00</published>
+    <updated>2026-12-24T12:00:00-06:00</updated>
+    <summary>The home page has a new part on who does the work.</summary>
+  </entry>
+  <entry>
+    <title>asi.blue</title>
+    <id>https://asi.blue/new/#2026-10-09-home</id>
+    <link rel="alternate" type="text/html" href="https://asi.blue/"/>
+    <published>2026-10-09T12:00:00-05:00</published>
+    <updated>2026-10-09T12:00:00-05:00</updated>
+    <summary>The home page now asks one question: can models from different labs, reasoning together, defend systems as reliably as a careful human reviewer?</summary>
+  </entry>
+  <entry>
+    <title>From AI-found bugs to installed protection</title>
+    <id>https://asi.blue/new/#2026-10-07-proposal-installed-protection</id>
+    <link rel="alternate" type="text/html" href="https://asi.blue/proposal-installed-protection/"/>
+    <published>2026-10-07T12:00:00-05:00</published>
+    <updated>2026-10-07T12:00:00-05:00</updated>
+    <summary>My one-page proposal from September 14.</summary>
+  </entry>
+  <entry>
+    <title>ASI.contractors, release v1</title>
+    <id>https://asi.blue/new/#2026-10-07-proposal-asi-contractors</id>
+    <link rel="alternate" type="text/html" href="https://asi.blue/proposal-asi-contractors/"/>
+    <published>2026-10-07T12:00:00-05:00</published>
+    <updated>2026-10-07T12:00:00-05:00</updated>
+    <summary>My September 14 proposal, kept as it was dated.</summary>
+  </entry>
+  <entry>
+    <title>ASI.blue</title>
+    <id>https://asi.blue/new/#2026-10-07-home</id>
+    <link rel="alternate" type="text/html" href="https://asi.blue/"/>
+    <published>2026-10-07T12:00:00-05:00</published>
+    <updated>2026-10-07T12:00:00-05:00</updated>
+    <summary>The site went up: defensive AI work, checked across labs.</summary>
+  </entry>
+</feed>
