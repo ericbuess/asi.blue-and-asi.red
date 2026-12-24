@@ -23,6 +23,9 @@
     sheets().forEach(function (d) { d.open = false; d.querySelector('summary').focus(); });
   });
 
+  var foot = document.querySelector('.foot');
+  if (foot && window.IntersectionObserver) new IntersectionObserver(function (seen) { r.classList.toggle('at-foot', seen[seen.length - 1].isIntersecting); }).observe(foot);
+
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href]');
     if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || a.target === '_blank') return;
