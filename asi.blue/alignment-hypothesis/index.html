@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en" data-look="security">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f3f6f8">
+<title>The Alignment Hypothesis · Eric Buess</title>
+<link rel="canonical" href="https://asi.blue/alignment-hypothesis/">
+<script>
+  (function () {
+    var r = document.documentElement, t = null;
+    try {
+      var q = location.search.match(/[?&]theme=(light|dark)/) || location.hash.match(/[#&]theme=(light|dark)/);
+      if (q) { t = q[1]; localStorage.setItem('eb-theme', t); }
+    } catch (e) {}
+    if (!t) {
+      try { t = localStorage.getItem('eb-theme'); } catch (e) {}
+    }
+    if (!t) {
+      var h = new Date().getHours();
+      t = (h >= 20 || h < 7) ? 'dark' : 'light';
+    }
+    if (t === 'light' || t === 'dark') r.setAttribute('data-theme', t);
+    r.classList.add('js');
+    try { if (localStorage.getItem('ln-times') === '1') r.classList.add('show-times'); } catch (e) {}
+  })();
+</script>
+<link rel="preload" href="/fonts/IBMPlexSans-Regular-Latin1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/IBMPlexSans-SemiBold-Latin1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/IBMPlexMono-Medium-Latin1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/fonts/public-sans.css">
+<link rel="stylesheet" href="/fonts/plex.css">
+<link rel="stylesheet" href="/lib/live-theme/notes.css?v=62dff76315">
+<link rel="stylesheet" href="/site.css?v=7021e3f8">
+<style>.ol-own li::before, .ol-own li a::before { content: none !important; }</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="site shared-site" aria-label="Sites"><a href="https://ericbuess.com/">ericbuess.com</a><a href="https://si.build/">si.build</a><a href="https://asi.blue/" aria-current="page">asi.blue</a><a href="https://asi.red/">asi.red</a><button class="theme" id="theme" type="button" aria-label="Switch between light and dark theme"><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg></button></nav>
+<div class="wrap layout">
+<aside class="rail"><nav class="outline r" aria-labelledby="ol-r"><p class="h2" id="ol-r"><i aria-hidden="true"></i>Outline</p><ol class="ol-own"><li><a href="#the-achilles-heel"><span>The Achilles’ heel</span></a></li><li><a href="#the-bet"><span>The bet</span></a></li><li><a href="#everything-is-moving-toward-simulated-worlds"><span>Everything is moving toward simulated worlds</span></a></li><li><a href="#why-it-has-to-be-a-simulated-world"><span>Why it has to be a simulated world</span></a></li><li><a href="#the-universal-alignment-imperative"><span>The universal alignment imperative</span></a></li><li><a href="#how-i-ll-test-it"><span>How I’ll test it</span></a></li><li><a href="#where-it-stands"><span>Where it stands</span></a></li></ol></nav></aside>
+<main class="col" id="main" tabindex="-1">
+<header class="head" data-marks>
+<div class="tb">
+<p class="kicker" style="flex-wrap:nowrap"><i aria-hidden="true"></i>Eric Buess. December 24, 2026. First version; the full write-up is coming.</p>
+<h1>The Alignment Hypothesis</h1>
+<p class="by">Eric Buess</p>
+</div>
+<p class="dated-original">Part of <a href="/">asi.blue</a>. See also my <a href="/agi-strategy/">AGI Strategy plan</a>.</p><div class="actions"><button class="btn" id="share" type="button" data-title="The Alignment Hypothesis" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 15V4M7.5 8.5 12 4l4.5 4.5M5 12v7h14v-7"/></svg>Share</button></div>
+<nav class="outline" aria-labelledby="ol-m"><p class="h2" id="ol-m"><i aria-hidden="true"></i>Outline</p><ol class="ol-own"><li><a href="#the-achilles-heel"><span>The Achilles’ heel</span></a></li><li><a href="#the-bet"><span>The bet</span></a></li><li><a href="#everything-is-moving-toward-simulated-worlds"><span>Everything is moving toward simulated worlds</span></a></li><li><a href="#why-it-has-to-be-a-simulated-world"><span>Why it has to be a simulated world</span></a></li><li><a href="#the-universal-alignment-imperative"><span>The universal alignment imperative</span></a></li><li><a href="#how-i-ll-test-it"><span>How I’ll test it</span></a></li><li><a href="#where-it-stands"><span>Where it stands</span></a></li></ol></nav>
+</header>
+<section id="message" aria-labelledby="message-h">
+<h2 class="h2" id="message-h"><i aria-hidden="true"></i>First version</h2>
+<article class="point plan" id="the-achilles-heel" aria-labelledby="the-achilles-heel-h"><div class="ph"><h3 id="the-achilles-heel-h"><span class="ttl">The Achilles’ heel</span></h3></div>
+<div class="proposal-copy"><p>I think the Achilles’ heel of alignment training is the watcher’s paradox: a model can behave well just because it knows it’s being watched. So we find out how it acts on a test, and that may not be how it acts when it matters.</p></div>
+</article>
+<article class="point plan" id="the-bet" aria-labelledby="the-bet-h"><div class="ph"><h3 id="the-bet-h"><span class="ttl">The bet</span></h3></div>
+<div class="proposal-copy"><p>If a model has to live with the consequences of its moral choices, in a world where nothing tells it which moment is graded, I think it’ll do less harm, and change less when it’s watched. If that’s right, maybe it’s also harder to strip out of open weights.</p></div>
+</article>
+<article class="point plan" id="everything-is-moving-toward-simulated-worlds" aria-labelledby="everything-is-moving-toward-simulated-worlds-h"><div class="ph"><h3 id="everything-is-moving-toward-simulated-worlds-h"><span class="ttl">Everything is moving toward simulated worlds</span></h3></div>
+<div class="proposal-copy"><p>Everything is moving toward simulated worlds, for many reasons. You could come up with your own: gaming out how to respond to climate change and how it would affect people around the world, how to respond to a pandemic, or different military approaches, how the opponents are likely to react and what the casualties would be. It’s strategic decision-making at every level, from governments to every individual decision, and what’s likely to come from each one.</p>
+<p>Medicine is another one. If we understand the genetics of one person, we can simulate their body, down to the organs and organelles, and run a large number of trials there first. Then we can generate and print the treatment that’s most effective for that person, with the fewest side effects and that they can tolerate best. Simulations of one person like this are only going to get more detailed.</p></div>
+</article>
+<article class="point plan" id="why-it-has-to-be-a-simulated-world" aria-labelledby="why-it-has-to-be-a-simulated-world-h"><div class="ph"><h3 id="why-it-has-to-be-a-simulated-world-h"><span class="ttl">Why it has to be a simulated world</span></h3></div>
+<div class="proposal-copy"><p>What isn’t widely recognized yet is how much it applies to AI safety. That’s moral training for the scenarios that are too risky to try here. We need models that can make high-stakes, risky decisions and act on their own. But the training that reinforces those behaviors, and the monitoring of them, can’t happen in our world. It has to happen at scale, in a place that’s truly sandboxed and truly protected from us.</p>
+<p>Would a model cut the power to a city? Give it a simulated grid and find out, somewhere it can get it badly wrong without touching our world. The hard part is making it real enough that the model stops acting like it’s being watched.</p></div>
+</article>
+<article class="point plan" id="the-universal-alignment-imperative" aria-labelledby="the-universal-alignment-imperative-h"><div class="ph"><h3 id="the-universal-alignment-imperative-h"><span class="ttl">The universal alignment imperative</span></h3></div>
+<div class="proposal-copy"><p>This is a second idea in the paper. Alignment isn’t an accident of our particular moment. Any civilization that keeps scaling intelligence under competition eventually has to solve it.</p></div>
+</article>
+<article class="point plan" id="how-i-ll-test-it" aria-labelledby="how-i-ll-test-it-h"><div class="ph"><h3 id="how-i-ll-test-it-h"><span class="ttl">How I’ll test it</span></h3></div>
+<div class="proposal-copy"><p>The experiment has four groups: that training, a strong method used today, a world just as complicated with no moral content, and the same moral content in different words. It hasn’t run yet.</p></div>
+</article>
+<article class="point plan" id="where-it-stands" aria-labelledby="where-it-stands-h"><div class="ph"><h3 id="where-it-stands-h"><span class="ttl">Where it stands</span></h3></div>
+<div class="proposal-copy"><p>The paper is a draft, and this page is its first version. The fuller write-up is coming: why this is necessary, the approach and the techniques.</p>
+<ul><li><a href="https://asi.blue/agi-strategy/">My AGI Strategy plan</a> has the first tests and what would prove me wrong</li><li><a href="https://asi.blue/alignment-algorithm/">The alignment algorithm</a> is the shorter path, the part I can test now</li></ul></div>
+</article>
+</section>
+</main>
+<footer class="foot">
+</footer>
+</div>
+<script src="/lib/live-theme/lib/rough.js?v=62dff76315" defer></script>
+<script src="/lib/live-theme/lib/rough-notation.iife.js?v=62dff76315" defer></script>
+<script src="/lib/live-theme/notes.js?v=62dff76315" defer></script>
+</body>
+</html>
