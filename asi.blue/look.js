@@ -16,4 +16,17 @@
     if (e.key !== 'Escape') return;
     sheets().forEach(function (d) { d.open = false; d.querySelector('summary').focus(); });
   });
+
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || a.target === '_blank') return;
+    if (a.origin !== location.origin || a.pathname !== location.pathname || a.search !== location.search) return;
+    if (a.hash.length > 1) { r.classList.add('glide'); return; }
+    e.preventDefault();
+    if (location.hash) history.replaceState(null, '', a.pathname + a.search);
+    r.classList.remove('glide');
+    window.scrollTo(0, 0);
+    var m = document.getElementById('main');
+    if (m) m.focus({ preventScroll: true });
+  });
 })();
