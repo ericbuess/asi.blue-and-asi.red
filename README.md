@@ -11,7 +11,7 @@ The sites are the easiest way to read this. Every page on asi.blue also has a pl
 ## About the history
 
 - It starts on October 9, 2026. asi.blue first went up two days before that, and I left that first version out.
-- I added everything through December 24 on that day, from the copies my web host keeps. The dates are the real ones.
+- I added everything through December 24 on that day, from the copies my web host kept. The dates are the real ones.
 - Since then, putting a page up also adds it here.
 - I took the comments out of the code. The rest is what a visitor gets.
 
