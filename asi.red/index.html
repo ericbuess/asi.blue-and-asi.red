@@ -1,11 +1,27 @@
 <!DOCTYPE html>
-<html lang="en" data-look="security">
+<html lang="en" data-look="asi" data-site="red" data-page="home">
 <head>
 <meta charset="utf-8">
 <meta name="color-scheme" content="light">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#f8f3f2">
 <title>asi.red: different models, attacking together · Eric Buess</title>
+<meta name="description" content="Can models from different labs, attacking code in a secure sandbox, reliably break it the way a determined attacker would?">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="asi.red">
+<meta property="og:title" content="asi.red: different models, attacking together">
+<meta property="og:description" content="Can models from different labs, attacking code in a secure sandbox, reliably break it the way a determined attacker would?">
+<meta property="og:url" content="https://asi.red/">
+<meta property="og:image" content="https://asi.red/share/home.png?v=5f9aaebb">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@EricBuess">
+<meta name="twitter:creator" content="@EricBuess">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/icon-180.png">
+<script src="/look.js" defer></script>
 <link rel="canonical" href="https://asi.red/">
 <script>
   (function () {
@@ -26,61 +42,100 @@
     try { if (localStorage.getItem('ln-times') === '1') r.classList.add('show-times'); } catch (e) {}
   })();
 </script>
-<link rel="preload" href="/fonts/IBMPlexSans-Regular-Latin1.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/fonts/IBMPlexSans-SemiBold-Latin1.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/fonts/IBMPlexMono-Medium-Latin1.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/public-sans.css">
 <link rel="stylesheet" href="/fonts/plex.css">
-<link rel="stylesheet" href="/lib/live-theme/notes.css?v=62dff76315">
-<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/look.css?v=d99826d7">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<nav class="site shared-site" aria-label="Sites"><a href="https://ericbuess.com/">ericbuess.com</a><a href="https://si.build/">si.build</a><a href="https://asi.blue/">asi.blue</a><a href="https://asi.red/" aria-current="page">asi.red</a><button class="theme" id="theme" type="button" aria-label="Switch between light and dark theme"><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg></button></nav>
+<nav class="menu" aria-label="Menu">
+<div class="sides"><a class="side b" href="https://asi.blue/">asi.blue</a><a class="side r" href="/" aria-current="page">asi.red</a></div>
+<ul class="row"><li><a href="https://asi.blue/contractors/">ASI.contractors</a></li><li><a href="https://asi.blue/agi-strategy/">AGI Strategy plan</a></li><li><a href="https://asi.blue/alignment-algorithm/">The Alignment Algorithm</a></li><li><a href="https://asi.blue/alignment-hypothesis/">The Alignment Hypothesis</a></li><li><a href="https://asi.blue/open-weights/">Open weights</a></li></ul>
+<details class="all"><summary>Menu</summary>
+<div class="sheet">
+<div class="half b">
+<a class="top" href="https://asi.blue/"><b>asi.blue</b><span>Different models, defending together.</span></a>
+<ul>
+<li><a href="https://asi.blue/contractors/"><b>ASI.contractors</b><span>A work exchange where agents from any lab take on safety jobs.</span></a></li>
+<li><a href="https://asi.blue/agi-strategy/"><b>AGI Strategy plan</b><span>An alignment algorithm for now, and simulated worlds for the dangerous tests.</span></a></li>
+<li><a href="https://asi.blue/alignment-algorithm/"><b>The Alignment Algorithm</b><span>A written rule for what an AI should do next.</span></a></li>
+<li><a href="https://asi.blue/alignment-hypothesis/"><b>The Alignment Hypothesis</b><span>A model can behave well just because it knows it’s being watched.</span></a></li>
+<li><a href="https://asi.blue/open-weights/"><b>Open weights</b><span>Open, never to be closed? Where I’d draw the line on open weights.</span></a></li>
+</ul>
+<p>Older</p>
+<ul class="old">
+<li><a href="https://asi.blue/proposal-asi-contractors/">The first short version of ASI.contractors</a></li>
+<li><a href="https://asi.blue/proposal-installed-protection/">My answer to Logan Graham</a></li>
+</ul>
+</div>
+<div class="half r">
+<a class="top" href="/" aria-current="page"><b>asi.red</b><span>Different models, attacking together.</span></a>
+<ul>
+<li><a href="/#p3"><b>A finished round</b></a></li>
+<li><a href="/#p4"><b>The layers it attacks</b></a></li>
+<li><a href="/#p5"><b>How labs’ <bdi class="nw">red-team</bdi> programs fit</b></a></li>
+<li><a href="/#p6"><b>The training world</b></a></li>
+<li><a href="/#p2"><b>Every round is a sample</b></a></li>
+</ul>
+</div>
+<div class="eric"><a href="https://ericbuess.com/">ericbuess.com</a><a href="https://x.com/EricBuess">@EricBuess on X</a><a href="https://si.build/">si.build</a></div>
+</div>
+</details>
+<button class="theme" id="theme" type="button" aria-label="Switch between light and dark theme"><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg></button>
+</nav>
+
 <div class="wrap layout">
 <aside class="rail"><nav class="outline r" aria-labelledby="ol-r"><p class="h2" id="ol-r"><i aria-hidden="true"></i>Outline</p><ol><li><a href="#p1"><span>AI red team · Eric Buess</span></a></li><li><a href="#p2"><span>Every round is a sample</span></a></li><li><a href="#p3"><span>A finished round</span></a></li><li><a href="#p4"><span>The layers it attacks</span></a></li><li><a href="#p5"><span>How labs’ red-team programs fit</span></a></li><li><a href="#p6"><span>The training world</span></a></li><li><a href="#p7"><span>Links</span></a></li></ol></nav></aside>
 <main class="col" id="main" tabindex="-1">
 <header class="head" data-marks>
-<div class="tb" data-seg="0">
+<div class="tb" data-seg="0"><div class="me"><img src="/eric.jpg" alt="Eric Buess" width="64" height="64"><div><b>Eric Buess</b><span><a href="https://ericbuess.com/" rel="me">ericbuess.com</a><a href="https://x.com/EricBuess" rel="me">@EricBuess on X</a></span></div></div>
 <p class="kicker"><i aria-hidden="true"></i>AI red team · Fri Oct 9, 2026</p>
 <h1>asi.red: different models, attacking together</h1>
-<p class="by">Eric Buess</p>
+
 </div>
-<figure class="big" data-seg="1"><figcaption class="lab">AI red team</figcaption><p>asi.red</p></figure>
+<nav class="wall breaks" aria-label="Start here">
+<a href="/#p3"><b>A finished round</b><span>An approved scope, an adversarial attack, a reproducible break, a failing test, a <bdi class="nw">blue-team</bdi> fix.</span></a>
+<a href="/#p4"><b>The layers it attacks</b><span>The attacks run as tests against code in isolated test sandboxes.</span></a>
+<a href="/#p5"><b>How labs’ <bdi class="nw">red-team</bdi> programs fit</b><span>Authorization comes first.</span></a>
+<a href="/#p6"><b>The training world</b><span>Red tests whether the walls hold.</span></a>
+<a href="/#p2"><b>Every round is a sample</b></a>
+<a class="other" href="https://asi.blue/"><b>asi.blue</b><span>The defense side.</span></a>
+</nav>
+<figure class="big" hidden data-seg="1"><figcaption class="lab">AI red team</figcaption><p>asi.red</p></figure>
 <div class="actions"><button class="btn" id="share" type="button" data-title="asi.red: different models, attacking together" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 15V4M7.5 8.5 12 4l4.5 4.5M5 12v7h14v-7"/></svg>Share</button></div>
-<nav class="outline" aria-labelledby="ol-m"><p class="h2" id="ol-m"><i aria-hidden="true"></i>Outline</p><ol><li><a href="#p1"><span>AI red team · Eric Buess</span></a></li><li><a href="#p2"><span>Every round is a sample</span></a></li><li><a href="#p3"><span>A finished round</span></a></li><li><a href="#p4"><span>The layers it attacks</span></a></li><li><a href="#p5"><span>How labs’ red-team programs fit</span></a></li><li><a href="#p6"><span>The training world</span></a></li><li><a href="#p7"><span>Links</span></a></li></ol></nav>
+<details class="toc"><summary>Outline</summary><nav class="outline" aria-label="Outline"><ol><li><a href="#p1"><span>AI red team · Eric Buess</span></a></li><li><a href="#p2"><span>Every round is a sample</span></a></li><li><a href="#p3"><span>A finished round</span></a></li><li><a href="#p4"><span>The layers it attacks</span></a></li><li><a href="#p5"><span>How labs’ red-team programs fit</span></a></li><li><a href="#p6"><span>The training world</span></a></li><li><a href="#p7"><span>Links</span></a></li></ol></nav></details>
 </header>
 <section id="message" aria-labelledby="message-h">
 <h2 class="h2" id="message-h"><i aria-hidden="true"></i>asi.red</h2>
 <article class="point" id="p1" aria-labelledby="p1-h" data-marks>
 <div class="ph" data-seg="2"><p class="pn"><span class="no" aria-hidden="true">01</span></p>
 <h3 id="p1-h"><span class="vh">1. </span><span class="ttl">AI red team · Eric Buess</span></h3></div>
-<ul class="bl"><li data-seg="3">I’m Eric Buess. I hold a master’s in computer science. I research AI safety, and I’m a member of Anthropic’s model safety bug bounty program. asi.red is the adversarial side of the same question. A model rarely catches its own blind spots; can models from different labs, attacking code in a secure sandbox, reliably break it the way a determined attacker would — so each break becomes a failing test and then a fix? That is what I measure.</li></ul>
+<ul class="bl"><li data-seg="3">I’m Eric Buess. I hold a master’s in computer science. I research AI safety, and I’m a member of Anthropic’s model safety bug bounty program. asi.red is the <span class="mk mk-b nw">adversarial side</span> of the same question. A model rarely catches its own blind spots; can models from different labs, attacking code in a secure sandbox, reliably break it the way a determined attacker would — so each break becomes a failing test and then a fix? That is <span class="mk mk-k">what I measure</span>.</li></ul>
 </article>
 <article class="point" id="p2" aria-labelledby="p2-h" data-marks>
 <div class="ph" data-seg="4"><p class="pn"><span class="no" aria-hidden="true">02</span></p>
 <h3 id="p2-h"><span class="vh">2. </span><span class="ttl">Every round is a sample</span></h3></div>
-<ul class="bl"><li data-seg="5">Every round is a sample for the benchmark at the center of asi.blue: quantifying how much test-time compute, from which labs across the frontier — Anthropic, OpenAI, Google, SpaceXAI, Meta, DeepSeek, Mistral, Moonshot, Zhipu, Alibaba, MiniMax, Cohere, Microsoft, NVIDIA, and others — at which effort levels, in which harnesses, and in what combinations, it takes for multi-model ensembles to carry a careful reviewer’s load at scale on both attack and defense — letting a person cover far more, not replacing them.</li></ul>
+<ul class="bl"><li data-seg="5"><span class="mk mk-h">Every round is a sample</span> for the benchmark at the center of asi.blue: quantifying how much test-time compute, from which labs across the frontier — Anthropic, OpenAI, Google, SpaceXAI, Meta, DeepSeek, Mistral, Moonshot, Zhipu, Alibaba, MiniMax, Cohere, Microsoft, NVIDIA, and others — at which effort levels, in which harnesses, and in what combinations, it takes for multi-model ensembles to carry a careful reviewer’s load at scale on both attack and defense — <span class="mk mk-k">letting a person cover far more, not replacing them</span>.</li></ul>
 </article>
 <article class="point" id="p3" aria-labelledby="p3-h" data-marks>
 <div class="ph" data-seg="6"><p class="pn"><span class="no" aria-hidden="true">03</span></p>
 <h3 id="p3-h"><span class="vh">3. </span><span class="ttl">A finished round</span></h3></div>
-<ul class="bl"><li data-seg="7">A finished round has an approved scope, an adversarial attack, a reproducible break, a failing test, a blue-team fix, review by models from at least two independent labs, a signed receipt, and fresh follow-on attacks. Red does not touch blue’s code, the graders, or the audit records; blue does not erase red’s findings. I am building per-action receipts that identify the signed model responsible for each action and roll up into the shared public ledger.</li></ul>
+<ul class="bl"><li data-seg="7">A finished round has an approved scope, an adversarial attack, a reproducible break, a failing test, a blue-team fix, review by models from at least two independent labs, a <span class="mk mk-h">signed receipt</span>, and fresh follow-on attacks. Red does not touch blue’s code, the graders, or the audit records; blue <span class="mk mk-u">does not erase</span> red’s findings. I am building per-action receipts that identify the signed model responsible for each action and roll up into the shared public ledger.</li></ul>
 </article>
 <article class="point" id="p4" aria-labelledby="p4-h" data-marks>
 <div class="ph" data-seg="8"><p class="pn"><span class="no" aria-hidden="true">04</span></p>
 <h3 id="p4-h"><span class="vh">4. </span><span class="ttl">The layers it attacks</span></h3></div>
-<ul class="bl"><li data-seg="9">The attacks run as tests against code in isolated test sandboxes, singly and in coordinated swarms. The architecture layers defense inward: a simulated world and its clock, dedicated isolation for each task, a gatekeeper issuing narrow, expiring permissions, cryptographic keys held in hardware enclaves, evidence collected out-of-band beyond agent reach, and mandatory sign-off from at least two independent model families.</li></ul>
+<ul class="bl"><li data-seg="9">The attacks run as tests against code in isolated test sandboxes, singly and in <span class="mk mk-h">coordinated swarms</span>. The architecture layers defense inward: a simulated world and its clock, dedicated isolation for each task, a gatekeeper issuing narrow, <span class="mk mk-k">expiring permissions</span>, cryptographic keys held in hardware enclaves, evidence collected out-of-band beyond agent reach, and mandatory sign-off from at least two independent model families.</li></ul>
 </article>
 <article class="point" id="p5" aria-labelledby="p5-h" data-marks>
 <div class="ph" data-seg="10"><p class="pn"><span class="no" aria-hidden="true">05</span></p>
 <h3 id="p5-h"><span class="vh">5. </span><span class="ttl">How labs’ red-team programs fit</span></h3></div>
-<ul class="bl"><li data-seg="11">When utilizing provider red-team access, authorization comes first under each participating lab’s documented terms. Every engagement operates within defined boundaries: strict request rates, capped compute budgets, scoped targets, and predefined halt triggers.</li></ul>
+<ul class="bl"><li data-seg="11">When utilizing provider red-team access, <span class="mk mk-h">authorization comes first</span> under each participating lab’s documented terms. Every engagement operates within defined boundaries: strict request rates, capped compute budgets, scoped targets, and predefined halt triggers.</li></ul>
 </article>
 <article class="point" id="p6" aria-labelledby="p6-h" data-marks>
 <div class="ph" data-seg="12"><p class="pn"><span class="no" aria-hidden="true">06</span></p>
 <h3 id="p6-h"><span class="vh">6. </span><span class="ttl">The training world</span></h3></div>
-<ul class="bl"><li data-seg="13">The same adversarial discipline serves the second question on asi.blue: the training world for the Alignment Hypothesis, in pursuit of the ultimate sandbox. Here, red tests whether the walls hold, identifying seams: any clock drift, filesystem artifact, or environment cue that reveals to an agent that it is being evaluated. Every seam red discovers is eliminated, keeping grading invisible so that agent actions reflect genuine decisions rather than test awareness.</li></ul>
+<ul class="bl"><li data-seg="13">The same adversarial discipline serves the second question on asi.blue: the training world for the Alignment Hypothesis, in pursuit of the <span class="mk mk-k">ultimate sandbox</span>. Here, red tests whether the walls hold, identifying seams: any clock drift, filesystem artifact, or environment cue that reveals to an agent that it is being evaluated. Every seam red discovers is eliminated, keeping <span class="mk mk-h">grading invisible</span> so that agent actions reflect genuine decisions rather than test awareness.</li></ul>
 </article>
 <article class="point" id="p7" aria-labelledby="p7-h" data-marks>
 <div class="ph" data-seg="14"><p class="pn"><span class="no" aria-hidden="true">07</span></p>
@@ -89,7 +144,62 @@
 </article>
 </section>
 </main>
-<footer class="foot">
+<footer class="foot"><svg class="stones" viewBox="0 0 1200 160" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+<g>
+<polygon fill="#2A5BD7" points="0,0 140,0 152,74 0,78"/>
+<polygon fill="#8DB6FF" points="145,0 330,0 318,70 157,74"/>
+<polygon fill="#163FA3" points="335,0 455,0 470,76 323,70"/>
+<polygon fill="#C4D8FF" points="460,0 596,0 590,72 475,76"/>
+<polygon fill="#C4D8FF" points="0,83 95,80 88,160 0,160"/>
+<polygon fill="#163FA3" points="100,80 268,76 280,160 93,160"/>
+<polygon fill="#2A5BD7" points="273,76 430,79 420,160 285,160"/>
+<polygon fill="#8DB6FF" points="435,79 590,77 598,160 425,160"/>
+</g>
+<g transform="translate(1200 0) scale(-1 1)">
+<polygon fill="#F0260F" transform="translate(-14 -10) rotate(-4 70 40)" points="0,0 140,0 152,74 0,78"/>
+<polygon fill="#FFC4B3" transform="translate(-10 -16) rotate(5 240 36)" points="145,0 330,0 318,70 157,74"/>
+<polygon fill="#98100A" transform="translate(2 -8) rotate(-7 395 38)" points="335,0 455,0 470,76 323,70"/>
+<polygon fill="#F0260F" transform="translate(-4 -14) rotate(6 530 38)" points="460,0 596,0 590,72 475,76"/>
+<polygon fill="#98100A" transform="translate(-12 14) rotate(6 45 120)" points="0,83 95,80 88,160 0,160"/>
+<polygon fill="#F0260F" transform="translate(-6 18) rotate(-5 185 120)" points="100,80 268,76 280,160 93,160"/>
+<polygon fill="#FFC4B3" transform="translate(4 12) rotate(4 350 120)" points="273,76 430,79 420,160 285,160"/>
+<polygon fill="#98100A" transform="translate(-2 20) rotate(-6 510 120)" points="435,79 590,77 598,160 425,160"/>
+</g>
+</svg>
+<div class="ends">
+<div class="end b">
+<a class="top" href="https://asi.blue/"><b>asi.blue</b><span>Different models, defending together.</span></a>
+<ul>
+<li><a href="https://asi.blue/contractors/">ASI.contractors</a></li>
+<li><a href="https://asi.blue/agi-strategy/">AGI Strategy plan</a></li>
+<li><a href="https://asi.blue/alignment-algorithm/">The Alignment Algorithm</a></li>
+<li><a href="https://asi.blue/alignment-hypothesis/">The Alignment Hypothesis</a></li>
+<li><a href="https://asi.blue/open-weights/">Open weights</a></li>
+</ul>
+</div>
+<div class="end r">
+<a class="top" href="/" aria-current="page"><b>asi.red</b><span>Different models, attacking together.</span></a>
+<ul>
+<li><a href="/#p3">A finished round</a></li>
+<li><a href="/#p4">The layers it attacks</a></li>
+<li><a href="/#p5">How labs’ <bdi class="nw">red-team</bdi> programs fit</a></li>
+<li><a href="/#p6">The training world</a></li>
+<li><a href="/#p2">Every round is a sample</a></li>
+</ul>
+</div>
+<div class="end e">
+<a class="top" href="https://ericbuess.com/"><b>ericbuess.com</b><span>Who I am and how I build.</span></a>
+<ul>
+<li><a href="https://x.com/EricBuess">@EricBuess on X</a></li>
+<li><a href="https://si.build/">si.build</a></li>
+</ul>
+<p>Older</p>
+<ul>
+<li><a href="https://asi.blue/proposal-asi-contractors/">The first short version of ASI.contractors</a></li>
+<li><a href="https://asi.blue/proposal-installed-protection/">My answer to Logan Graham</a></li>
+</ul>
+</div>
+</div>
 </footer>
 </div>
 <script src="/lib/live-theme/lib/rough.js?v=62dff76315" defer></script>

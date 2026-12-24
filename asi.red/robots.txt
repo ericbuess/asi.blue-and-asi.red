@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://asi.red/sitemap.xml
