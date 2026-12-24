@@ -1,0 +1,7 @@
+# Every file stays byte for byte as it was served.
+* -text
+*.woff2 binary
+*.ttf binary
+*.png binary
+*.jpg binary
+*.ico binary
