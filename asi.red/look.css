@@ -386,7 +386,7 @@ html[data-counted] .outline a::before{display:none}
 [data-page="home"] .me{margin-top:8px}
 [data-page="home"] .me img{width:50px;height:50px}
 .voice{position:relative;z-index:2;margin:5px 0 0 var(--pad);max-width:min(47vw,206px);font-size:18px;line-height:24px;text-wrap:balance}
-html[data-site="red"] .voice{line-height:27px}
+html[data-site="red"] .voice{line-height:27px}.voice .mk-c{margin-right:.5em}
 .wall{position:relative}
 .wall a{position:relative;display:flex;flex-direction:column;justify-content:center;color:var(--ink);text-decoration:none}
 .wall b{font-weight:500;font-size:22px;line-height:25px;color:var(--key);text-wrap:balance}
@@ -484,6 +484,8 @@ dt{padding:11px 0 0;border-top:1px solid var(--line);font-weight:700;line-height
 dd{margin:0;padding:2px 0 14px}
 dd+dd{padding-top:0}
 
+html{background:var(--paper)}
+html.at-foot{background:var(--joint)}
 .foot{background:var(--joint);color:#EDF3FF}
 .ridge{height:calc(var(--pw)*.3075);background:var(--grass) var(--px) calc(var(--pw)*.2495)/var(--pw) auto no-repeat,var(--top) var(--px) 0/var(--pw) auto no-repeat var(--paper)}
 .ends{padding:18px var(--pad) 48px;display:grid;gap:26px}
