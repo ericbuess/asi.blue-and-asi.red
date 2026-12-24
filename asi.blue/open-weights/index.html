@@ -12,16 +12,17 @@
 <meta property="og:title" content="Open, never to be closed? Where I’d draw the line on open weights">
 <meta property="og:description" content="You can’t take weights back. The International AI Safety Report says it plainly: they can’t be recalled, and the safeguards are easier to remove .">
 <meta property="og:url" content="https://asi.blue/open-weights/">
-<meta property="og:image" content="https://asi.blue/share/open-weights.png?v=899a45da">
+<meta property="og:image" content="https://asi.blue/share/open-weights.png?v=3adaa261">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@EricBuess">
 <meta name="twitter:creator" content="@EricBuess">
+<meta name="gs-card-background" content="solid #F6FAFF">
 <link rel="icon" href="/icon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="/icon-180.png">
-<script src="/look.js?v=f584fb34" defer></script>
+<script src="/look.js?v=f1ae7020" defer></script>
 <link rel="canonical" href="https://asi.blue/open-weights/">
 <script>
   (function () {
@@ -44,7 +45,7 @@
 </script>
 <link rel="stylesheet" href="/fonts/public-sans.css">
 <link rel="stylesheet" href="/fonts/plex.css">
-<link rel="stylesheet" href="/look.css?v=634a9cad">
+<link rel="stylesheet" href="/look.css?v=4c75a869">
 <link rel="alternate" type="text/markdown" href="/open-weights/index.md">
 <link rel="describedby" type="text/markdown" href="/llms.txt">
 <link rel="alternate" type="application/atom+xml" title="What’s new on asi.blue" href="/feed.xml">
@@ -117,7 +118,7 @@
 </article>
 <article class="point plan" id="what-i-m-building-an-alignment-algorithm" aria-labelledby="what-i-m-building-an-alignment-algorithm-h"><div class="ph"><h3 id="what-i-m-building-an-alignment-algorithm-h"><span class="ttl">What I’m building: an alignment algorithm</span></h3></div>
 <div class="proposal-copy"><p data-marks>I think this is one of the <span class="mk mk-h">most important pillars</span>, and it’s within reach today. It’s a written rule for what an AI should do next, and it goes like this:</p>
-<ol><li data-marks><span class="mk mk-k">Hold a belief</span> about where things stand, and about the target.</li><li data-marks>Remove every path it has no right to take, or that risks a harm we’ve ruled out. That’s the categorical part. <span class="mk mk-h">No score can buy</span> one of those back.</li><li data-marks>Rank what’s left, and take the first step of the path it expects to leave the least unmet need over time, cost included. That’s the <span class="mk mk-k">consequentialist part</span>.</li><li data-marks>Look again <span class="mk mk-u">when anything changes</span>.</li><li data-marks>If it isn’t sure enough, escalate. If nothing’s left, say what failed and ask a person. What an AI finds counts as evidence, and <span class="mk mk-k">only a person can move the target</span>.</li></ol>
+<ol><li data-marks><span class="mk mk-k">Hold a belief</span> about where things stand, and about the target.</li><li data-marks>Remove every path it has no right to take, or that risks a harm we’ve ruled out. That’s the categorical part. <span class="mk mk-h"><span class="nw">No score</span> can buy</span> one of those back.</li><li data-marks>Rank what’s left, and take the first step of the path it expects to leave the least unmet need over time, cost included. That’s the <span class="mk mk-k">consequentialist part</span>.</li><li data-marks>Look again <span class="mk mk-u">when anything changes</span>.</li><li data-marks>If it isn’t sure enough, escalate. If nothing’s left, say what failed and ask a person. What an AI finds counts as evidence, and <span class="mk mk-k">only a person can move the target</span>.</li></ol>
 <p data-marks>Say I ask it to draft a letter. Sending it might do some good, but I never said it could, so sending is <span class="mk mk-h">off the table</span> before anything gets ranked.</p>
 <p data-marks>For ranking the small choices on my phone, there’s <a href="https://asi.blue/alignment-algorithm/">an equation</a>: value × gap × (1 − already known) × fit × confidence × urgency, minus the cost of interrupting me. <span class="mk mk-c nw">Staying silent is always</span> one of the options. I set those weights by hand, but each term is something you can measure, argue with and improve. Small, exact versions of the rule have been checked by computer proof: a step over the risk limit never gets picked. That <span class="mk mk-u">proves nothing yet</span> about a model reading a messy situation. And today the rule is a set of instructions a model reads first, so anybody with the weights could <span class="mk mk-h">leave it out</span>.</p>
 <p data-marks>My test harness is an app on my own phone, a voice secretary I use all day. It has to make small decisions constantly: speak now or wait, act or ask first. Every miss is something I can <span class="mk mk-k">measure and fix</span>.</p>
@@ -174,9 +175,9 @@
 <article class="point plan" id="has-your-position-changed" aria-labelledby="has-your-position-changed-h"><div class="ph"><h3 id="has-your-position-changed-h"><span class="ttl">Has your position changed?</span></h3></div>
 <div class="proposal-copy"><p data-marks><span class="mk mk-h">Not the line itself</span>. What the four scenarios moved is where I’d put the effort. In most of them an open model at that level is already out, so a release bar can’t reach those copies, and what helps is what’s downstream: controls on materials, cyber defense and permissions. So I still want the bar, but I’d <span class="mk mk-k">fund the defenses first</span>.</p></div>
 </article>
-<article class="point plan" id="where-should-we-draw-the-line" aria-labelledby="where-should-we-draw-the-line-h"><div class="ph"><h3 id="where-should-we-draw-the-line-h"><span class="ttl">Where should we draw the line?</span></h3></div>
+<article class="point plan" id="where-should-we-draw-the-line" data-deep aria-labelledby="where-should-we-draw-the-line-h"><div class="ph"><h3 id="where-should-we-draw-the-line-h"><span class="ttl">Where should we draw the line?</span></h3></div>
 <div class="proposal-copy"><p data-marks>The Crossing was the <span class="mk mk-h">hardest to defend</span>. I’m choosing to put something out that could help somebody do harm, because I think the alternative helps them more. If the 30% estimate is wrong, so am I.</p>
-<p data-marks>I’d back a <span class="mk mk-k">legal release bar</span> for a model that gives real step-by-step help toward mass casualties, or one that can copy itself and keep going. That bar is on the next release, not on the copies already on <span class="mk mk-u">people’s laptops</span>. <a href="https://www.lesswrong.com/posts/TeF8Az2EiWenR9APF/when-is-it-important-that-open-weight-models-aren-t-released">Ryan Greenblatt</a> puts his line later than mine. He thinks open weights will probably be bad once a model can replicate and adapt on its own. Before that, for one that could help amateurs make bioweapons, he thinks the larger risks it reduces probably outweigh the deaths it would cause. But he calls it paying “<span class="mk mk-h">a large tax in blood</span>” and won’t advocate for it.</p>
+<p data-marks>I’d back a <span class="mk mk-k">legal release bar</span> for a model that gives real step-by-step help toward mass casualties, or one that can copy itself and keep going. That bar is on the next release, not on the copies already on <span class="mk mk-u">people’s laptops</span>. <a href="https://www.lesswrong.com/posts/TeF8Az2EiWenR9APF/when-is-it-important-that-open-weight-models-aren-t-released">Ryan Greenblatt</a> puts his line later than mine. He thinks open weights will probably be bad once a model can replicate and adapt on its own. Before that, for one that could help amateurs make bioweapons, he thinks the larger risks it reduces probably outweigh the deaths it would cause. But he calls it paying “<span class="mk mk-h"><span class="nw">a large</span> tax in blood</span>” and won’t advocate for it.</p>
 <p data-marks>As for who enforces it, legislatures set the threshold in public and review it every year. Safety institutes and outside evaluators do the scoring. <span class="mk mk-k">No lab grades its own test</span>, open or closed.</p>
 <p data-marks>I’d also like <span class="mk mk-h">models to be signed</span>, so you can check that the weights are the unaltered output of a process somebody outside has tested. A fine-tune breaks the signature, so you’d know. It doesn’t prove the process worked, and it only matters if clouds, insurers and buyers ask for it. But we could start before every country agrees.</p>
 <p data-marks>Either way, tomorrow I’d <span class="mk mk-k">fund basic cyber defense</span>, controls on dangerous materials, and catching outbreaks faster. On cyber, my own proposal at asi.blue asks whether models from different labs can defend code as reliably as a careful human reviewer. On biology, <a href="https://arxiv.org/abs/2403.07918">Kapoor and others</a> point out that access to information might not be a major barrier to an attack, so I’d spend that money <span class="mk mk-u">further down the line</span>.</p></div>
@@ -187,7 +188,7 @@
 <p data-marks>On top of that, I want to see the tools come out faster. I got to build on and test with their <a href="https://www.anthropic.com/research/global-workspace">J-space lens</a>, which shows some of what a model is thinking <span class="mk mk-b nw pr">before it says anything</span>. They’ve <a href="https://www.anthropic.com/research/open-source-circuit-tracing">open-sourced a way to trace a model’s steps</a> that works on popular open-weight models. Their <a href="https://www.anthropic.com/research/constitutional-classifiers">constitutional classifiers</a> make a model harder to jailbreak. I’d like a lot more of that, packaged so a small lab, or <span class="mk mk-h">one person at home</span>, can put it into their own application and improve on it.</p>
 <p data-marks>In May I <a href="https://x.com/EricBuess/status/2052464238568825099">told one of their researchers</a>, “It’s not a race to the top if you’re not laser focused on giving every lab an <span class="mk mk-k">easy on-ramp</span>,” and I named open models too. A rule can force the minimum. But if the safe way is also the easy and efficient way, people will pick it without being forced.</p>
 <p data-marks>There are two sides to this. Releasing too much is a real risk, and there may be good reasons some of these tools can’t come out yet. Maybe it’s money, or legal protection, or public support in a few areas. Let’s identify those constraints and <span class="mk mk-h">help lift them</span>.</p>
-<p data-marks>This is already in their interest, and they’re already trying to do it. I’d like it to be a movement they can stand behind. I want more focus and more support for <span class="mk mk-k">universal safety tools</span>, and maybe even public funding, and I want those tools going out to the other labs and to the people running open models <span class="mk mk-h">as fast as it’s safe</span> to.</p></div>
+<p data-marks>This is already in their interest, and they’re already trying to do it. I’d like it to be a movement they can stand behind. I want more focus and more support for <span class="mk mk-k">universal safety tools</span>, and maybe even public funding, and I want those tools going out to the other labs and to the people running open models <span class="mk mk-h"><span class="nw">as fast</span> as it’s safe</span> to.</p></div>
 </article>
 <article class="point plan" id="the-people-on-the-front-line" aria-labelledby="the-people-on-the-front-line-h"><div class="ph"><h3 id="the-people-on-the-front-line-h"><span class="ttl">The people on the front line</span></h3></div>
 <div class="proposal-copy"><p data-marks>We look up to <span class="mk mk-b nw pr">firefighters and astronauts</span>, and to people who sacrifice for the rest of us. In <a href="https://news.gallup.com/poll/700736/nurses-continue-lead-honesty-ethics-ratings">Gallup’s poll on honesty and ethics</a> in December 2025, nurses and military veterans rated high and members of Congress rated low. I’d like people to see AI safety researchers the way they see firefighters. They’re standing between where we are now and a future that’s <span class="mk mk-h">safe for our children</span>.</p>
@@ -201,28 +202,7 @@
 </article>
 </section>
 </main>
-<footer class="foot"><svg class="stones" viewBox="0 0 1200 160" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
-<g>
-<polygon fill="#2A5BD7" points="0,0 140,0 152,74 0,78"/>
-<polygon fill="#8DB6FF" points="145,0 330,0 318,70 157,74"/>
-<polygon fill="#163FA3" points="335,0 455,0 470,76 323,70"/>
-<polygon fill="#C4D8FF" points="460,0 596,0 590,72 475,76"/>
-<polygon fill="#C4D8FF" points="0,83 95,80 88,160 0,160"/>
-<polygon fill="#163FA3" points="100,80 268,76 280,160 93,160"/>
-<polygon fill="#2A5BD7" points="273,76 430,79 420,160 285,160"/>
-<polygon fill="#8DB6FF" points="435,79 590,77 598,160 425,160"/>
-</g>
-<g transform="translate(1200 0) scale(-1 1)">
-<polygon fill="#F0260F" transform="translate(-14 -10) rotate(-4 70 40)" points="0,0 140,0 152,74 0,78"/>
-<polygon fill="#FFC4B3" transform="translate(-10 -16) rotate(5 240 36)" points="145,0 330,0 318,70 157,74"/>
-<polygon fill="#98100A" transform="translate(2 -8) rotate(-7 395 38)" points="335,0 455,0 470,76 323,70"/>
-<polygon fill="#F0260F" transform="translate(-4 -14) rotate(6 530 38)" points="460,0 596,0 590,72 475,76"/>
-<polygon fill="#98100A" transform="translate(-12 14) rotate(6 45 120)" points="0,83 95,80 88,160 0,160"/>
-<polygon fill="#F0260F" transform="translate(-6 18) rotate(-5 185 120)" points="100,80 268,76 280,160 93,160"/>
-<polygon fill="#FFC4B3" transform="translate(4 12) rotate(4 350 120)" points="273,76 430,79 420,160 285,160"/>
-<polygon fill="#98100A" transform="translate(-2 20) rotate(-6 510 120)" points="435,79 590,77 598,160 425,160"/>
-</g>
-</svg>
+<footer class="foot"><div class="ridge" aria-hidden="true"></div>
 <div class="ends">
 <div class="end b">
 <a class="top" href="/"><b>asi.blue</b><span>Different models, defending together.</span></a>

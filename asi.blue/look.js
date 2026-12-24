@@ -7,6 +7,12 @@
   new MutationObserver(function () { requestAnimationFrame(set); }).observe(r, { attributes: true, attributeFilter: ['data-theme'] });
   window.addEventListener('load', set); set();
 
+  var wide = innerWidth, back;
+  window.addEventListener('resize', function () {
+    if (innerWidth === wide) return;
+    wide = innerWidth; r.classList.add('marks-wait'); clearTimeout(back); back = setTimeout(function () { r.classList.remove('marks-wait'); }, 650);
+  });
+
   function sheets() { return [].slice.call(document.querySelectorAll('.toc[open],.menu details[open]')); }
   document.addEventListener('click', function (e) {
     var link = e.target.closest && e.target.closest('a');

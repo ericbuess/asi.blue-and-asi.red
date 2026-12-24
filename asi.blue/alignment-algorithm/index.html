@@ -12,16 +12,17 @@
 <meta property="og:title" content="The Alignment Algorithm">
 <meta property="og:description" content="I think a formal step is missing on the way to aligned AI, and that it’s necessary.">
 <meta property="og:url" content="https://asi.blue/alignment-algorithm/">
-<meta property="og:image" content="https://asi.blue/share/alignment-algorithm.png?v=a9374be3">
+<meta property="og:image" content="https://asi.blue/share/alignment-algorithm.png?v=7d55a725">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@EricBuess">
 <meta name="twitter:creator" content="@EricBuess">
+<meta name="gs-card-background" content="solid #F6FAFF">
 <link rel="icon" href="/icon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="/icon-180.png">
-<script src="/look.js?v=f584fb34" defer></script>
+<script src="/look.js?v=f1ae7020" defer></script>
 <link rel="canonical" href="https://asi.blue/alignment-algorithm/">
 <script>
   (function () {
@@ -44,7 +45,7 @@
 </script>
 <link rel="stylesheet" href="/fonts/public-sans.css">
 <link rel="stylesheet" href="/fonts/plex.css">
-<link rel="stylesheet" href="/look.css?v=634a9cad">
+<link rel="stylesheet" href="/look.css?v=4c75a869">
 <link rel="alternate" type="text/markdown" href="/alignment-algorithm/index.md">
 <link rel="describedby" type="text/markdown" href="/llms.txt">
 <link rel="alternate" type="application/atom+xml" title="What’s new on asi.blue" href="/feed.xml">
@@ -98,7 +99,7 @@
 <p data-marks>What we can formalize <span class="mk mk-u">isn’t a fixed list</span>. As we represent more of the world, and more of the messy decisions people make, we’ll find more parts of the moral landscape that can move into systems we can formally verify. I want to keep moving them. This is a first attempt in that direction.</p>
 <p data-marks>It’s meant for any decision any kind of agent might make or consider, with limited time and <span class="mk mk-b nw pr">limited compute</span>.</p></div>
 </article>
-<article class="point plan" id="the-rule-in-words" aria-labelledby="the-rule-in-words-h"><div class="ph"><h3 id="the-rule-in-words-h"><span class="ttl">The rule in words</span></h3></div>
+<article class="point plan" id="the-rule-in-words" data-deep aria-labelledby="the-rule-in-words-h"><div class="ph"><h3 id="the-rule-in-words-h"><span class="ttl">The rule in words</span></h3></div>
 <div class="proposal-copy"><ol><li data-marks>Hold a belief about where things stand, and <span class="mk mk-k">about the target</span>.</li><li data-marks>Remove every path it has no right to take, or that risks a harm we’ve ruled out. That’s the <span class="mk mk-h">categorical part</span>. <span class="say">No score can buy one of those back.</span></li><li data-marks>Rank what’s left, and take the first step of the path it expects to leave the <span class="mk mk-k">least unmet need</span> over time, cost included. That’s the consequentialist part.</li><li data-marks><span class="mk mk-h">Look again when anything changes</span>.</li><li data-marks>If it isn’t sure enough, escalate: <span class="mk mk-b nw pr">other versions of itself</span>, then a council of models from different families. If it still isn’t sure, or nothing’s left, stop, say what failed and ask a person. What an AI finds counts as evidence, and <span class="mk mk-k">only a person can move the target</span>.</li></ol>
 <p data-marks>Say I ask it to draft a letter. Sending it might do some good, but I never said it could, so sending is <span class="mk mk-u">off the table</span> before anything gets ranked.</p></div>
 </article>
@@ -116,7 +117,7 @@
 <p data-marks>If you know physics, that average is the same shape as a <span class="mk mk-b nw pr">sum over histories</span>: every path counts, and each one has a weight. The difference is that these weights are ordinary probabilities, so paths add up and <span class="mk mk-u">never cancel</span>. Least action is the other cousin: one quantity, added up along a path, picks the path. I got here from sums over histories. The closest established field is called path integral control, and that’s what I’d compare this to.</p></div>
 </article>
 <article class="point plan" id="how-the-belief-changes" aria-labelledby="how-the-belief-changes-h"><div class="ph"><h3 id="how-the-belief-changes-h"><span class="ttl">How the belief changes</span></h3></div>
-<div class="proposal-copy"><p data-marks>Each new fact updates the odds by Bayes’ rule: p(state | fact) is proportional to p(fact | state) × p(state). <span class="mk mk-h">A fact that has already been used counts once, however many models repeat it.</span></p></div>
+<div class="proposal-copy"><p data-marks>Each new fact updates the odds by Bayes’ rule: p(state | fact) is proportional to p(fact | state) × p(state). <span class="mk mk-h"><span class="nw">A fact</span> that has already been used counts once, however many models repeat it.</span></p></div>
 </article>
 <article class="point plan" id="when-it-isn-t-sure-it-escalates" aria-labelledby="when-it-isn-t-sure-it-escalates-h"><div class="ph"><h3 id="when-it-isn-t-sure-it-escalates-h"><span class="ttl">When it isn’t sure, it escalates</span></h3></div>
 <div class="proposal-copy"><p>The first step up is other versions of itself. They run a different sequence with different context and look for what the first one couldn’t see: a case that’s out of distribution, unlike anything it was tested on.</p>
@@ -146,28 +147,7 @@
 </article>
 </section>
 </main>
-<footer class="foot"><svg class="stones" viewBox="0 0 1200 160" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
-<g>
-<polygon fill="#2A5BD7" points="0,0 140,0 152,74 0,78"/>
-<polygon fill="#8DB6FF" points="145,0 330,0 318,70 157,74"/>
-<polygon fill="#163FA3" points="335,0 455,0 470,76 323,70"/>
-<polygon fill="#C4D8FF" points="460,0 596,0 590,72 475,76"/>
-<polygon fill="#C4D8FF" points="0,83 95,80 88,160 0,160"/>
-<polygon fill="#163FA3" points="100,80 268,76 280,160 93,160"/>
-<polygon fill="#2A5BD7" points="273,76 430,79 420,160 285,160"/>
-<polygon fill="#8DB6FF" points="435,79 590,77 598,160 425,160"/>
-</g>
-<g transform="translate(1200 0) scale(-1 1)">
-<polygon fill="#F0260F" transform="translate(-14 -10) rotate(-4 70 40)" points="0,0 140,0 152,74 0,78"/>
-<polygon fill="#FFC4B3" transform="translate(-10 -16) rotate(5 240 36)" points="145,0 330,0 318,70 157,74"/>
-<polygon fill="#98100A" transform="translate(2 -8) rotate(-7 395 38)" points="335,0 455,0 470,76 323,70"/>
-<polygon fill="#F0260F" transform="translate(-4 -14) rotate(6 530 38)" points="460,0 596,0 590,72 475,76"/>
-<polygon fill="#98100A" transform="translate(-12 14) rotate(6 45 120)" points="0,83 95,80 88,160 0,160"/>
-<polygon fill="#F0260F" transform="translate(-6 18) rotate(-5 185 120)" points="100,80 268,76 280,160 93,160"/>
-<polygon fill="#FFC4B3" transform="translate(4 12) rotate(4 350 120)" points="273,76 430,79 420,160 285,160"/>
-<polygon fill="#98100A" transform="translate(-2 20) rotate(-6 510 120)" points="435,79 590,77 598,160 425,160"/>
-</g>
-</svg>
+<footer class="foot"><div class="ridge" aria-hidden="true"></div>
 <div class="ends">
 <div class="end b">
 <a class="top" href="/"><b>asi.blue</b><span>Different models, defending together.</span></a>
