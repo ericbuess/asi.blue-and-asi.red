@@ -242,7 +242,7 @@ The review arrived through the normal scheduled Board route while the Bot deskto
 
 The editor retained the short brief as the primary handoff, labelled the practical questions an optional technical annex, and made the coverage ambition explicit without supplying an unsupported percentage. A separate internal check clarified that a second model does not by itself establish evaluator independence. These small post-review edits were checked editorially; the native reviewer did not see their exact final wording. The illustrative workflow and nuanced interpretability limitations remain in the optional annex. The review's suggestion that a diagram itself implied a shipped product was not accepted. Its statement that the entire brief was new was unsupported: a brief existed in 1.2.
 
-The delivery record and qualified disposition are available in [the project review record](https://github.com/ericbuess/project-coordination/tree/main/research/post-crash-recovery-20260913/cloud-intake/review-003). No additional complete multi-provider round, live reply-tree search, pilot, funding or endorsement is implied. Public version 1.1 and the private approval site's older 1.2 copy remain unchanged until separately updated.
+The delivery record and qualified disposition are in the project review record, which is not public. No additional complete multi-provider round, live reply-tree search, pilot, funding or endorsement is implied. Public version 1.1 and the private approval site's older 1.2 copy remain unchanged until separately updated.
 
 ### Revision 1.4, 14 September 2026: what the rest of the thread taught
 
