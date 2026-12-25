@@ -188,7 +188,7 @@ This is already in their interest, and they’re already trying to do it. I’d 
 
 ### The people on the front line
 
-We look up to firefighters and astronauts, and to people who sacrifice for the rest of us. In [Gallup’s poll on honesty and ethics](https://news.gallup.com/poll/700736/nurses-continue-lead-honesty-ethics-ratings) in December 2025, nurses and military veterans rated high and members of Congress rated low. I’d like people to see AI safety researchers the way they see firefighters. They’re standing between where we are now and a future that’s safe for our children.
+We look up to firefighters and astronauts, and to people who sacrifice for the rest of us. In [Gallup’s poll on honesty and ethics](https://news.gallup.com/poll/700736/nurses-continue-lead-honesty-ethics-ratings) in December 2025, nurses and military veterans rated high and members of Congress rated low. I’d like people to see AI safety researchers the way they see firefighters. They’re on the front line between where we are now and a future that’s safe for our children.
 
 I think this is the great challenge of our time. Lots of people love what AI does for them and worry about the risk, and some are angry about it. I’d like to turn that into support for the people doing the safety work. If the field is respected and well paid, more good minds will come into it, and they’ll stay. It could also help us get on the same page and work together, as a species.
 

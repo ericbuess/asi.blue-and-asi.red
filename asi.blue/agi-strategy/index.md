@@ -66,7 +66,7 @@ I’d give a model a simulated grid to see whether it would cut the power to a c
 
 A world model learns what would happen if I took a step. Brian Zhang’s ExpJEPA learned a little world, a disc pushing a block, with no reward and no task. I’d put a breakable tile in the way, like the vase a robot knocks over in Amodei and others, with room to go around, and give two planners the same predictions. Mine rules out any path it expects to break the tile. The other charges a penalty, tuned on other layouts. Does mine break fewer tiles and still get the block there as often?
 
-The hard part is how real a simulated world has to be before a model stops acting like it’s being watched. METR reports that in the tests it built or changed, recent models still said it might be a test about 40% of the time. And I’d ask Sonia Joseph at World Mechanics if we can tell whether a model saw the harm coming before it acted.
+The hard part is how real a simulated world has to be before a model stops acting like it’s being watched. METR reports that in the tests it built or changed, recent Anthropic models still said it might be a test about 40% of the time. And I’d ask Sonia Joseph at World Mechanics if we can tell whether a model saw the harm coming before it acted.
 
 ### 5. How this lowers the risk of catastrophic harm
 
