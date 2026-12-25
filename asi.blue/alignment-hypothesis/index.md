@@ -14,10 +14,6 @@ Part of [asi.blue](https://asi.blue/). See also my [AGI Strategy plan](https://a
 
 I think the Achilles’ heel of alignment training is the watcher’s paradox: a model can behave well just because it knows it’s being watched. So we find out how it acts on a test, and that may not be how it acts when it matters.
 
-### The bet
-
-If a model has to live with the consequences of its moral choices, in a world where nothing tells it which moment is graded, I think it’ll do less harm, and change less when it’s watched. If that’s right, maybe it’s also harder to strip out of open weights.
-
 ### Everything is moving toward simulated worlds
 
 I think everything is moving toward simulated worlds, for many reasons. You could come up with your own: gaming out how to respond to climate change and how it would affect people around the world, how to respond to a pandemic, or different military approaches, how the opponents are likely to react and what the casualties would be. It’s strategic decision-making at every level, from governments to every individual decision, and what’s likely to come from each one.
@@ -42,7 +38,7 @@ The experiment has four groups: that training, a strong method used today, a wor
 
 The paper is a draft, and this page is its first version. The fuller write-up is coming: why this is necessary, the approach and the techniques.
 
-- [My AGI Strategy plan](https://asi.blue/agi-strategy/) has the first tests and what would prove me wrong
+- [My AGI Strategy plan](https://asi.blue/agi-strategy/) has the first tests
 - [The alignment algorithm](https://asi.blue/alignment-algorithm/) is the shorter path, the part I can test now
 
 ---

@@ -92,7 +92,7 @@ The list goes on. There’s a market for it in games and in video generation, an
 
 Virtual worlds also get at one significant problem in alignment training, the watcher’s paradox: a model can behave well just because it knows it’s being watched.
 
-That’s where [the Alignment Hypothesis](https://asi.blue/alignment-hypothesis/) comes in, a paper I’m still drafting. My bet is that if a model has to live with the consequences of its moral choices, in a world where nothing tells it which moment is graded, it’ll do less harm, and change less when it’s watched. If that’s right, maybe it’s also harder to strip out of open weights. I haven’t run the experiment yet.
+That’s where [the Alignment Hypothesis](https://asi.blue/alignment-hypothesis/) comes in, a paper I’m still drafting. I haven’t run the experiment yet.
 
 A second idea in it is what I call the universal alignment imperative. I don’t think alignment is an accident of our particular moment. I think any civilization that keeps scaling intelligence under competition eventually has to solve it. The full write-up of both is coming soon.
 
