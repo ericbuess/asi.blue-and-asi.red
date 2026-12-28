@@ -1,0 +1,7 @@
+# asi.red
+
+> Different models, attacking together.
+
+Base URL: https://asi.red/
+
+Free to use with credit to Eric Buess. [License](https://github.com/ericbuess/asi.blue-and-asi.red/blob/main/LICENSE).
