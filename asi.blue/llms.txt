@@ -37,3 +37,5 @@ Base URL: https://asi.blue/
 
 - [asi.red](https://asi.red/): Eric Buess’s AI safety work, the attack side. Its question: can AI models from different labs, attacking code in a secure sandbox, reliably break it the way a determined attacker would, so each break becomes a failing test and then a fix?
 - [ericbuess.com](https://ericbuess.com/): Eric Buess’s own site: what he does, how he works by voice without a screen, his films, his notes from talks, and podcasts he’s been on.
+
+Free to use with credit to Eric Buess. [License](https://github.com/ericbuess/asi.blue-and-asi.red/blob/main/LICENSE).
