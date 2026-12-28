@@ -12,7 +12,7 @@ Part of [asi.blue](https://asi.blue/). The bigger plan is [ASI.contractors](http
 
 ### The short version
 
-My main point is simulation. I think one significant problem in alignment training is the watcher’s paradox. A model can behave well just because it knows it’s being watched. And we need models to be able to make high-stakes, risky decisions and act on their own, but they can’t go through that training in our world, where one mistake could be a catastrophe. So it has to happen at scale in simulated worlds that are truly sandboxed, where nothing tells a model which moment is graded, and where it can get it badly wrong without touching ours.
+I have several points. One is simulation. I think one significant problem in alignment training is the watcher’s paradox. A model can behave well just because it knows it’s being watched. And we need models to be able to make high-stakes, risky decisions and act on their own, but they can’t go through that training in our world, where one mistake could be a catastrophe. So it has to happen at scale in simulated worlds that are truly sandboxed, where nothing tells a model which moment is graded, and where it can get it badly wrong without touching ours.
 
 That’s my longer path. A lot of AI is already deep in our systems, and it won’t all move into a simulation. By late October, METR reports, less than 3% of the steering in Anthropic’s main group of agent teams came from people in the chat. I don’t feel like we have time to wait a year.
 
