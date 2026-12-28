@@ -17,4 +17,4 @@ The sites are the easiest way to read this. Every page on asi.blue also has a pl
 
 ## Using it
 
-I haven't picked a license yet, so for now please link to it. The fonts and two small drawing scripts were made by other people, and their [licenses](licenses) are here too.
+Anyone may use my work here for free if my name stays on it. Pieces by others that I quote or show keep their own terms.
