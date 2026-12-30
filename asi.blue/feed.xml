@@ -5,8 +5,16 @@
   <id>tag:asi.blue,2026:new</id>
   <link rel="alternate" type="text/html" href="https://asi.blue/"/>
   <link rel="self" type="application/atom+xml" href="https://asi.blue/feed.xml"/>
-  <updated>2026-12-24T12:00:00-06:00</updated>
+  <updated>2026-12-30T11:55:21-06:00</updated>
   <author><name>Eric Buess</name><uri>https://ericbuess.com/</uri></author>
+  <entry>
+    <title>Becoming an Alignmentist</title>
+    <id>tag:asi.blue,2026:new/2026-12-30-alignmentist</id>
+    <link rel="alternate" type="text/html" href="https://asi.blue/alignmentist/"/>
+    <published>2026-12-30T11:55:21-06:00</published>
+    <updated>2026-12-30T11:55:21-06:00</updated>
+    <summary>New page: Becoming an Alignmentist. I’m an alignmentist.</summary>
+  </entry>
   <entry>
     <title>Open, never to be closed? Where I’d draw the line on open weights</title>
     <id>tag:asi.blue,2026:new/2026-12-24-open-weights</id>

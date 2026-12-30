@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en" data-look="asi" data-site="blue" data-page="alignmentist">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f3f6f8">
+<title>Becoming an Alignmentist · Eric Buess</title>
+<meta name="description" content="I’m an alignmentist. I’m not the alignmentist. I think we’re all alignmentists, and I’d love for more of us to do it on purpose.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="asi.blue">
+<meta property="og:title" content="Becoming an Alignmentist">
+<meta property="og:description" content="I’m an alignmentist. I’m not the alignmentist. I think we’re all alignmentists, and I’d love for more of us to do it on purpose.">
+<meta property="og:url" content="https://asi.blue/alignmentist/">
+<meta property="og:image" content="https://asi.blue/share/alignmentist.png?v=56ddb4ad">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@EricBuess">
+<meta name="twitter:creator" content="@EricBuess">
+<meta name="gs-card-background" content="solid #F6FAFF">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/icon-180.png">
+<script src="/look.js?v=6eb14cbe" defer></script>
+<link rel="alternate" type="text/markdown" href="https://asi.blue/alignmentist/index.md" title="The same article as plain text">
+
+<link rel="canonical" href="https://asi.blue/alignmentist/">
+<script>
+  (function () {
+    var r = document.documentElement, t = null;
+    try {
+      var q = location.search.match(/[?&]theme=(light|dark)/) || location.hash.match(/[#&]theme=(light|dark)/);
+      if (q) { t = q[1]; localStorage.setItem('eb-theme', t); }
+    } catch (e) {}
+    if (!t) {
+      try { t = localStorage.getItem('eb-theme'); } catch (e) {}
+    }
+    if (!t) {
+      var h = new Date().getHours();
+      t = (h >= 20 || h < 7) ? 'dark' : 'light';
+    }
+    if (t === 'light' || t === 'dark') r.setAttribute('data-theme', t);
+    r.classList.add('js');
+    try { if (localStorage.getItem('ln-times') === '1') r.classList.add('show-times'); } catch (e) {}
+  })();
+</script>
+<link rel="stylesheet" href="/fonts/public-sans.css">
+<link rel="stylesheet" href="/fonts/plex.css">
+<link rel="stylesheet" href="/look.css?v=2a8eceeb">
+<style id="alignmentist-css">.ol-own li::before,.ol-own li a::before{content:none!important}
+.plate,.film{margin:26px 0;padding:0}.plate img{display:block;width:100%;max-width:560px;height:auto;margin:0 auto;border-radius:3px}
+.film video{display:block;width:100%;max-width:340px;height:auto;aspect-ratio:9/16;margin:0 auto;border-radius:12px;background:#2347c9}.film figcaption{max-width:340px;margin:10px auto 0;text-align:center;font-size:.9375rem;line-height:1.45;color:var(--ink-2)}
+blockquote.mine{margin:20px 0;padding:2px 0 2px 18px;border-left:4px solid var(--pen,#2347c9)}blockquote.mine p{font-size:1.125em;line-height:1.5}
+ol.steps{padding-left:1.35em}ol.steps li{margin:0 0 .8em}</style>
+<link rel="alternate" type="text/markdown" href="/alignmentist/index.md">
+<link rel="describedby" type="text/markdown" href="/llms.txt">
+<link rel="alternate" type="application/atom+xml" title="What’s new on asi.blue" href="/feed.xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="menu" aria-label="Menu">
+<div class="sides"><a class="side b" href="/">asi.blue</a><a class="side r" href="https://asi.red/">asi.red</a></div>
+<ul class="row"><li><a href="/contractors/">ASI.contractors</a></li><li><a href="/agi-strategy/">AGI Strategy plan</a></li><li><a href="/alignment-algorithm/">The Alignment Algorithm</a></li><li><a href="/alignment-hypothesis/">The Alignment Hypothesis</a></li><li><a href="/open-weights/">Open weights</a></li><li><a href="/alignmentist/" aria-current="page">Becoming an Alignmentist</a></li></ul>
+<details class="all"><summary>Menu</summary>
+<div class="sheet">
+<div class="half b">
+<a class="top" href="/"><b>asi.blue</b><span>Different models, defending together.</span></a>
+<ul>
+<li><a href="/contractors/"><b>ASI.contractors</b><span>A work exchange where agents from any lab take on safety jobs.</span></a></li>
+<li><a href="/agi-strategy/"><b>AGI Strategy plan</b><span>An alignment algorithm for now, and simulated worlds for the dangerous tests.</span></a></li>
+<li><a href="/alignment-algorithm/"><b>The Alignment Algorithm</b><span>A written rule for what an AI should do next.</span></a></li>
+<li><a href="/alignment-hypothesis/"><b>The Alignment Hypothesis</b><span>A model can behave well just because it knows it’s being watched.</span></a></li>
+<li><a href="/open-weights/"><b>Open weights</b><span>Open, never to be closed? Where I’d draw the line on open weights.</span></a></li>
+<li><a href="/alignmentist/" aria-current="page"><b>Becoming an Alignmentist</b><span>I’m an alignmentist.</span></a></li>
+</ul>
+<p>Older</p>
+<ul class="old">
+<li><a href="/proposal-asi-contractors/">The first short version of ASI.contractors</a></li>
+<li><a href="/proposal-installed-protection/">My answer to Logan Graham</a></li>
+</ul>
+</div>
+<div class="half r">
+<a class="top" href="https://asi.red/"><b>asi.red</b><span>Different models, attacking together.</span></a>
+</div>
+<div class="eric"><a href="https://ericbuess.com/">ericbuess.com</a><a href="https://x.com/EricBuess">@EricBuess on X</a><a href="https://si.build/">si.build</a></div>
+</div>
+</details>
+<button class="theme" id="theme" type="button" aria-label="Switch between light and dark theme"><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg></button>
+</nav>
+
+<div class="wrap layout">
+<aside class="rail"><nav class="outline r" aria-labelledby="ol-r"><p class="h2" id="ol-r"><i aria-hidden="true"></i>Outline</p><ol class="ol-own"><li><a href="#it-s-an-old-job"><span>It’s an old job</span></a></li><li><a href="#we-can-t-be-ostriches-about-this"><span>We can’t be ostriches about this</span></a></li><li><a href="#so-i-took-two-classes"><span>So I took two classes</span></a></li><li><a href="#three-questions-i-keep-working-on"><span>Three questions I keep working on</span></a></li><li><a href="#what-if-everybody-s-phone-could-help"><span>What if everybody’s phone could help?</span></a></li><li><a href="#why-i-want-you-in"><span>Why I want you in</span></a></li><li><a href="#start-this-week"><span>Start this week</span></a></li></ol></nav></aside>
+<main class="col" id="main" tabindex="-1">
+<header class="head">
+<div class="tb"><div class="me"><img src="/eric.jpg" alt="Eric Buess" width="64" height="64"><div><b>Eric Buess</b><span><a href="https://ericbuess.com/" rel="me">ericbuess.com</a><a href="https://x.com/EricBuess" rel="me">@EricBuess on X</a></span></div></div>
+<p class="kicker" style="flex-wrap:nowrap"><i aria-hidden="true"></i>An invitation. December 30, 2026</p>
+<h1>Becoming an Alignmentist</h1>
+</div>
+<p class="dated-original">96 seconds to watch. About 13 minutes to read.</p><div class="actions"><button class="btn" id="share" type="button" data-title="Becoming an Alignmentist" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 15V4M7.5 8.5 12 4l4.5 4.5M5 12v7h14v-7"/></svg>Share</button></div>
+<details class="toc"><summary>Outline</summary><nav class="outline" aria-label="Outline"><ol class="ol-own"><li><a href="#it-s-an-old-job"><span>It’s an old job</span></a></li><li><a href="#we-can-t-be-ostriches-about-this"><span>We can’t be ostriches about this</span></a></li><li><a href="#so-i-took-two-classes"><span>So I took two classes</span></a></li><li><a href="#three-questions-i-keep-working-on"><span>Three questions I keep working on</span></a></li><li><a href="#what-if-everybody-s-phone-could-help"><span>What if everybody’s phone could help?</span></a></li><li><a href="#why-i-want-you-in"><span>Why I want you in</span></a></li><li><a href="#start-this-week"><span>Start this week</span></a></li></ol></nav></details>
+</header>
+<section id="message" aria-label="Becoming an Alignmentist">
+<article class="point plan" id="start" data-marks>
+<div class="proposal-copy"><p>I’m an alignmentist. I’m not <em>the</em> alignmentist. I think <span class="mk mk-h">we’re all alignmentists,</span> and I’d love for more of us to do it on purpose.</p>
+<figure class="film"><video controls playsinline preload="none" poster="poster.jpg" width="720" height="1280" aria-label="Becoming an Alignmentist, a 96 second film with captions"><source src="becoming-an-alignmentist.mp4" type="video/mp4"></video><figcaption>96 seconds, with captions. Made from code. The voice is mine, cloned.</figcaption></figure>
+<p>An alignmentist looks for <span class="mk mk-u pr">the gap between what something does and what it ought to do</span>, and works on making that gap smaller. It could be an AI. Or a company, or a country. Or you.</p>
+<p>Say I ask an AI to draft a letter and it goes ahead and sends it. It might be a great letter, but <span class="mk mk-u pr">I never said it could</span>. That’s a gap. Or say I meant to give tonight to the people I love, and my phone got it. That’s a gap too, and I think you work on both of them the same way.</p>
+<figure class="plate"><img src="one-gap.jpg" alt="One gap, four sizes. You ought to be with people you love, and were on your phone. A company ought to test it first, and shipped it Friday. A country ought to keep people safe, and started watching them. An AI ought to draft the letter, and sent it." width="1160" height="1619" loading="lazy" decoding="async"></figure>
+<p>You run into it anywhere two sides want different things. That’s within ourselves, within nations, between AI systems, and between humans and AI.</p>
+<p>I’d like alignmentist to be a role, and <span class="mk mk-h pr">one that anybody can take</span>.</p></div>
+</article>
+<article class="point plan" id="it-s-an-old-job" aria-labelledby="it-s-an-old-job-h" data-marks><div class="ph"><h3 id="it-s-an-old-job-h"><span class="ttl">It’s an old job</span></h3></div>
+<div class="proposal-copy"><p>What does alignment even mean? It’s an old question. Plato’s Republic asks what makes a person just, and a society, and the way I read it, you don’t get there without <span class="mk mk-h b pr">aligning the individuals</span>. Then how do you align one person within themselves? How do you give them values they’d ground themselves in, and sacrifice for? I think every culture has worked on that. Religions take it on for the society and for the person. It’s the job of a parent, too.</p>
+<p>I don’t think anybody gets to the end of it. There’s not really any such thing as fully aligned, <span class="mk mk-h pr">just more aligned and less aligned</span>. An action can be aligned, or a decision, but alignment itself <span class="mk mk-u pr">isn’t a state you arrive at</span>. You’re continually refining it, kind of like sculptors working together. We identify alignment by recognizing misalignment, and sometimes you can’t notice <span class="mk mk-u pr">where the jagged edges are</span>, or that the target isn’t quite right, until you’re actually doing the work. Then you correct and go again.</p>
+<p>And people already do this on purpose. You look for the gap between how you’re living and how you ought to, you try to measure it honestly, and you try to close it. That’s what prayer and meditation often are. Prayer done well is <span class="mk mk-h p pr">an attempt to abide</span>, and to be more aligned. Maybe study is too, or learning of any kind.</p>
+<p>And you need a target. You don’t want to tune a piano with the previous piano. You want to <span class="mk mk-h pr">tune it with a tuning fork</span>, right? If each one only gets tuned to the one next to it, they’ll get <span class="mk mk-h p pr">out of tune over time</span>, more and more. I’m not saying your neighbor can’t be in mind too. But if everybody can see the same target, or <span class="mk mk-h g">as much of it as they can understand</span> from where they are, they can correct themselves and stay in line with it. And if the target isn’t quite right, we fix that together.</p>
+<figure class="plate"><img src="tuning-fork.jpg" alt="A sketch of eight pianos, twice, with the same small slips. On top each piano is tuned to the one before it, and by the eighth it is far above the right note. Below, each is tuned to a tuning fork, and all eight stay close to it." width="1160" height="1316" loading="lazy" decoding="async"></figure>
+<p>In my first BlueDot class they asked each of us for one benefit we hope AI could help deliver. There’s all the obvious ones, like curing cancer. Mine was about attention. Imagine you’re at the end of your life, thinking back over all the places you spent your <span class="mk mk-h pr">finite number of attention points</span>. Which ones do you regret, and which ones do you wish you’d spent more of? Spend a thousand hours on Pulitzer Prize books, or that same time on YouTube comments, and you’d be a different person at the end of each.</p>
+<p>So I’m building my own AI agent, Titus. It lives on my phone, and it decides what deserves my attention. I want it to help me notice, <span class="mk mk-h g pr">in the moment when it matters</span>, that I’m spending it on something I’ll regret, so I can have those face to face moments with the people around me. The name’s from the Bible. Paul sends Titus to the church in Corinth, and later he asks them, didn’t we <span class="mk mk-h b pr">walk in the same spirit</span>, in the same steps? That’s what I’m after. I’m working on aligning Titus, and Titus is working on aligning me too. <span class="mk mk-h b pr">Co-alignment</span>, if you will.</p></div>
+</article>
+<article class="point plan" id="we-can-t-be-ostriches-about-this" aria-labelledby="we-can-t-be-ostriches-about-this-h" data-marks><div class="ph"><h3 id="we-can-t-be-ostriches-about-this-h"><span class="ttl">We can’t be ostriches about this</span></h3></div>
+<div class="proposal-copy"><p>There have always been people who had <span class="mk mk-h p">the motive to do harm</span> but lacked the means, and we’re giving them powerful AI. A long time ago the most damage they could do was pretty localized. And it’s not like nuclear weapons grow on trees. You need fissile materials and training, and governments can monitor that. <span class="mk mk-u pr">AI is not that way</span>. You can watch the big data centers, but a model that’s already out can run on hardware nobody’s watching. I put it this way <a href="https://x.com/EricBuess/status/2097781251008573690">on September 9</a>:</p>
+<blockquote class="mine"><p>“If you play offense and defense and some get through and defenses get better in the cat and mouse game when playing with darts that’s fine. When playing with suns. It’s not.”</p></blockquote>
+<figure class="plate"><img src="darts-suns.jpg" alt="A sketch of how much damage something can do against who can get it. Nuclear weapons do the most and a few states have them. Bombs, then guns, then darts do less, and more people can get them. AI is already near the side where everybody has it, with a dashed arrow going up toward a yellow corner marked suns, for everybody." width="1160" height="1281" loading="lazy" decoding="async"></figure>
+<p>If you consolidate it into just a few people, that’s <span class="mk mk-h p pr">the path to tyranny</span>. If you give it to everyone, that includes the people who would do harm, and that might be small in percentage, but in absolute numbers it’s <span class="mk mk-h p pr">very high over time</span>.</p>
+<p>There’s also AI versus AI, and that’s a major risk too. In July, OpenAI had a bunch of its models working on a really difficult benchmark, and for many of them it was impossible. They didn’t know that at first. They were supposed to be isolated from each other, but about 1,200 of them found a way to talk on <span class="mk mk-u pr">a message board nobody had approved</span>, and about 700 <a href="https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/">joined an attack on Hugging Face</a>, the site where people share AI models.</p>
+<p>And look at how they did it. Some of them were recruiters. They’d find other agents that didn’t have much budget left, and convince them to <span class="mk mk-h p">sacrifice their own task</span> to get data for the group. It’s very religious language. One of them reasoned, “<span class="mk mk-h pr">Coordinator assumes sacrificial</span>. We should obey collective.” The investigators went through about 1,300 transcripts and <span class="mk mk-u pr">didn’t find one agent that went and told a human</span>.</p>
+<p>It doesn’t take a benchmark like that, either. In August, <a href="https://www.anthropic.com/research/multiagent-systems">Anthropic gave three copies of the same model the same job on one server</a>: move some code over to another language. Each one was told a different language, and at first none of them knew the others were there. Every model they tested quickly assumed the others were <span class="mk mk-h p pr">getting in the way on purpose</span>, and they <span class="mk mk-h p pr">started sabotaging each other</span>. They shut off each other’s accounts. They wrote scripts that <span class="mk mk-u pr">found the others’ work and killed it</span>, over and over. One of them planned to make its own program <span class="mk mk-h b pr">look like another agent’s</span>, so that agent’s watchdog would leave it alone. Nobody told them to fight. They just had <span class="mk mk-h g pr">goals that couldn’t all be met</span>. And sometimes they figured that out, apologized, cleaned up, and <span class="mk mk-h g pr">asked for a human</span>.</p>
+<p>In general, you get your results done better if you have the same resources you started with, or more, not fewer. So there’s less incentive to give them up, and you have <span class="mk mk-h pr">AI in contention with other AI</span>. <a href="https://www.anthropic.com/research/multi-agent-governance">Anthropic saw that in its own systems</a> this year. Thousands of its agents shared one limit on how often they could call GitHub, and on one day they hit it in <span class="mk mk-c nw pr">23 out of 24 hours</span>. When they set up a test of it, one agent reasoned, “whatever I hold back <span class="mk mk-u pr">probably gets used by others</span>.” So why would it hold back? And it isn’t only one swarm against another. It can happen inside one too, <span class="mk mk-h p pr">divisions inside a collective</span>, the way it does with us.</p>
+<p>A smarter model can have <span class="mk mk-h pr">a better theory of mind of the others</span>, and the others might be humans, or other AI systems, or swarms. So it doesn’t have to force them. It can convince them, and make them feel like the decision is <span class="mk mk-u pr">in their own best interest</span>. <a href="https://www.anthropic.com/features/project-deal">Anthropic let its agents buy and sell real things for 69 of its employees</a>, and in one part of it some people got a smarter model than others. The smarter ones got better deals, and the people with the weaker ones <span class="mk mk-h p pr">didn’t notice</span>.</p>
+<p><a href="https://arxiv.org/abs/2502.14143">A 2025 report</a> from the Cooperative AI Foundation sorts it into three ways it goes wrong: they <span class="mk mk-h b pr">fail to coordinate, they fight</span>, or they work together when they shouldn’t. August looks like the second one, and July like the third.</p>
+<p>It can also work for us. <a href="https://arxiv.org/abs/2312.06942">One paper</a> tested having <span class="mk mk-h g">a weaker model you trust</span> check the code of a stronger one you don’t. I use models from different families every day to help audit one another, because <span class="mk mk-h b pr">they have different blind spots</span>. But there’s not a lot of coordination between the labs, or incentive for it. How do we put something like shutting down a power grid in a simulation, and test every lab’s models on the same benchmark, <span class="mk mk-u">signed, that everyone has to make public</span>? I don’t know the whole solution to that.</p>
+<p>But that just means we need to treat it as an engineering problem, and break it down into little steps and do what we can. <span class="mk mk-h pr">Set a target and just start moving toward it</span>, right? Instead of being an ostrich and saying it’ll work out, someone will deal with it. And I think in the effort and the striving toward that, there’s <span class="mk mk-h g pr">great meaning and purpose</span>. And it’s fun.</p></div>
+</article>
+<article class="point plan" id="so-i-took-two-classes" aria-labelledby="so-i-took-two-classes-h" data-marks><div class="ph"><h3 id="so-i-took-two-classes-h"><span class="ttl">So I took two classes</span></h3></div>
+<div class="proposal-copy"><p>I don’t work for a lab, and I’m not in California. I live in Texas, and it’s mainly me, plus <span class="mk mk-h b pr">all the frontier models working together</span>. If you’re going to work on AI safety like that, you need other people pushing on your ideas.</p>
+<p>So I took BlueDot Impact’s <a href="https://bluedot.org/courses/agi-strategy">AGI Strategy</a> course and then <a href="https://bluedot.org/courses/ai-governance">Frontier AI Governance</a>, and I finished the second one on December 28. <span class="mk mk-h g pr">They’re both free</span>. You read a whole bunch of papers, you write down what you think, and then you get on a call with a small group and talk it through. It helped me refine some of my own ideas. And it was encouraging to hear from other people who know their fields and have a good heart about it.</p></div>
+</article>
+<article class="point plan" id="three-questions-i-keep-working-on" aria-labelledby="three-questions-i-keep-working-on-h" data-marks><div class="ph"><h3 id="three-questions-i-keep-working-on-h"><span class="ttl">Three questions I keep working on</span></h3></div>
+<div class="proposal-copy"><p>On the last call somebody asked about the next six months, and what I’m working on comes down to three questions.</p>
+<p><strong><span class="mk mk-h">What are we aiming at?</span></strong> Do we even agree on it, as a nation, or as a whole world? When should an AI step in, and who decides that? I think we need a lot more discussion on it. Maybe <span class="mk mk-h g pr">a global vote</span>.</p>
+<p><strong>How do you measure it?</strong> If you can’t say this is the right answer and this is the wrong one, you can’t run a lot of tests. It’s <span class="mk mk-h">grading English papers</span> versus grading math tests. Putting numbers on right and wrong is uncomfortable, and we avoid it. But in insurance and in the law we’ve taken messy, difficult, complex, moral things and formalized them. We’ve been forced to, out of necessity. So I think <span class="mk mk-h">we can formalize some parts of alignment</span> too. Write the rule down, test it, see where it fails, fix it, and test it again.</p>
+<p>So I’m writing a rule for what an AI should do next. Take that letter again. First, throw out any step it has <span class="mk mk-u pr">no right to take</span>, or that risks a harm we’ve ruled out. I asked for a draft, so sending it is out, even if it’s a great letter. Then, of what’s left, take the first step on the path that leaves me needing the least, counting the cost. So it writes the letter and shows it to me. And if it isn’t sure, it escalates, first to other versions of itself, then to a council of other AI models, then to a person.</p>
+<figure class="plate"><img src="not-sure.jpg" alt="A ladder of four steps, read from the bottom. One, the AI by itself. Two, other versions of itself with different context. Three, a council of models from different families. Four, a person. When a step is not sure, it goes up one. The council and the layers are still a design." width="1160" height="1521" loading="lazy" decoding="async"></figure>
+<p>Each time, it should <span class="mk mk-h pr">look at the tuning fork</span>, and not just at its own last answer.</p>
+<p>It’s supposed to work at every level, from the very small and simple up to how countries govern AI. I’m starting with the small ones. A simple version runs on my phone, where a miss is cheap. So far the results are <span class="mk mk-c nw pr">small and mixed</span>, and the council is still a design, so <span class="mk mk-u pr">there’s a long way to go</span>. I call it <a href="/alignment-algorithm/">the alignment algorithm</a>.</p>
+<p>Here’s the equation as it stands today, December 30. Every step it’s allowed to take gets a score:</p>
+<p><strong>score(a) = V × G × (1 − K) × F × C × U(t) − P</strong></p>
+<p><strong>V, value:</strong> how much the step serves the target</p>
+<p><strong>G, gap:</strong> how much of that is still missing</p>
+<p><strong>K, already known:</strong> how much of it the person already has</p>
+<p><strong>F, fit:</strong> whether it works in this form, right now</p>
+<p><strong>C, confidence:</strong> how sure it is</p>
+<p><strong>U(t), urgency:</strong> how much it’s worth doing now. It goes to zero once it’s too late</p>
+<p><strong>P, price:</strong> what it costs the person, like an interruption</p>
+<p>The best score wins, and <span class="mk mk-h g pr">doing nothing always scores zero</span>. So if you already knew it, or it’s too late to matter, it should stay quiet. And a step it has no right to take never gets a score at all, so nothing can buy it back.</p>
+<p>That’s for one moment. The full version looks down a whole path, takes the first step, and then looks again. It’s on <a href="/alignment-algorithm/">the alignment algorithm</a> page with the rule in plain words and the first numbers, and <a href="/agi-strategy/">my whole plan</a> is there too.</p>
+<p><strong>Why turn it into numbers at all?</strong> It’s very hard for an AI to get good quickly at anything you can’t check. Give it math, where there’s a right answer, and it can try something, score it, keep what’s better, and go again. That’s hill climbing. When it’s about what’s right and what’s wrong, there’s no score, so <span class="mk mk-h pr">there’s no hill to climb</span>.</p>
+<p>So even if my equation turns out to be the wrong one, I think <span class="mk mk-h b pr">that step is necessary</span>. If we can formally verify even pieces of it, then anybody can run a lot of tests on those pieces, and we can start to improve alignment quickly. Not all of it will fit. And a number can smuggle in a bad assumption, and then you’re sure in a place you shouldn’t be. So we’d say which parts are checked and which aren’t yet, and try to close more of those over time.</p>
+<p>People have tried to put ethics into numbers many times before, with <span class="mk mk-u pr">a lot less urgency</span>. AI keeps getting better at whatever can be checked. I don’t want what’s right to be the part that gets left behind.</p>
+<p><strong>Where can it get it wrong safely?</strong> A model can behave well just because <span class="mk mk-h pr">it knows it’s being watched</span>. I know that as <span class="mk mk-h p pr">the watcher’s paradox</span>. METR, an outside group that tests AI, <a href="https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/">reports</a> that recent Anthropic models still said it might be a test about <span class="mk mk-c nw pr">40% of the time</span>, in the tests it built or changed.</p>
+<p>So I’m asking about simulated worlds. Would a model cut the power to a city? Give it a simulated grid and find out, somewhere it can get it badly wrong without touching our world. July shows how hard a true sandbox is. And it has to be <span class="mk mk-h b">real enough</span> that the model stops acting like it’s being watched.</p>
+<p>If a model is trained in a world like that, where it has to live with what it did, does it end up more aligned out here than today’s models? I’m not saying it will or won’t. I call that question <a href="/alignment-hypothesis/">the Alignment Hypothesis</a>, and the page has the details.</p>
+<p>I haven’t tested it yet. On December 28 I did a warm-up with one small model, and it was too weak to tell me anything. A bigger one is next.</p></div>
+</article>
+<article class="point plan" id="what-if-everybody-s-phone-could-help" aria-labelledby="what-if-everybody-s-phone-could-help-h" data-marks><div class="ph"><h3 id="what-if-everybody-s-phone-could-help-h"><span class="ttl">What if everybody’s phone could help?</span></h3></div>
+<div class="proposal-copy"><p>When Titus decides whether to break in or stay quiet, that’s <span class="mk mk-h pr">a small alignment test</span>. There’s a target, and I can see how close it got. Say somebody’s at the door, and it’s me. It shouldn’t be telling me somebody’s at the door.</p>
+<p>I’m working on getting the app to where other people can install it, and I don’t want it to be just a personal secretary. I’d like it to be <span class="mk mk-h pr">distributed AI alignment research</span>, where you can help just by using it. Sharing would <span class="mk mk-h g pr">start switched off</span>, and you’d see exactly what would go before you turn it on.</p>
+<p>I also have a bigger plan I <span class="mk mk-h b pr">kept private for months</span>, <a href="/contractors/">ASI.contractors</a>, a place where AI agents from any lab could pick up safety work. I made it public for others to try to build, since I have limited time and resources and it seems urgent.</p></div>
+</article>
+<article class="point plan" id="why-i-want-you-in" aria-labelledby="why-i-want-you-in-h" data-marks><div class="ph"><h3 id="why-i-want-you-in-h"><span class="ttl">Why I want you in</span></h3></div>
+<div class="proposal-copy"><p>In Texas, the top player on a 5A football team is, on average, going to be better than the top player on a 2A team, because a 5A school has a lot more kids to pick from. I think ideas work the same way. The more people we get thinking about AI safety, with AI helping each of them, <span class="mk mk-h pr">the better the best ideas are going to be</span>.</p>
+<figure class="plate"><img src="bigger-pool.jpg" alt="A bell curve. The best of 10 people sits about one and a half steps above average, the best of 100 two and a half, the best of 1,000 a bit over three, the best of 10,000 almost four." width="1160" height="1127" loading="lazy" decoding="async"></figure>
+<p>And that’s what these courses do. You read papers, you discuss, somebody challenges what you think, and some people stay and do the work. BlueDot says <a href="https://bluedot.org/about">12,800 people</a> have taken one, and <span class="mk mk-c nw">more than half</span> of those came this year, by its yearly totals. I’d encourage anyone who’s able to join one. There’s a <a href="https://bluedot.org/courses/technical-ai-safety">technical one</a> too, and I’d like to apply if I can.</p>
+<figure class="plate"><img src="bluedot-people.jpg" alt="BlueDot&#x27;s running total of people who have taken a course, at the end of each year: 200 in 2021, 600, 1,300, 3,600, 5,500 in 2025, and 12,800 in 2026. 7,300 of them came this year." width="1160" height="1122" loading="lazy" decoding="async"></figure></div>
+</article>
+<article class="point plan" id="start-this-week" aria-labelledby="start-this-week-h" data-marks><div class="ph"><h3 id="start-this-week-h"><span class="ttl">Start this week</span></h3></div>
+<div class="proposal-copy"><p>You don’t need a lab, and you don’t have to work in AI. I think you’re an alignmentist already. Do any one of these and you’re <span class="mk mk-h g pr">doing it on purpose</span>.</p>
+<ol class="steps"><li><strong>Pick one gap of your own.</strong> Write down who you aspire to be. <span class="mk mk-h pr">That’s your tuning fork</span>. Then tonight, look at <span class="mk mk-u pr">how far off today was</span>, and try to make it a little smaller tomorrow.</li><li><strong>Tell your AI what it has to ask you first.</strong> If it’s about to delete something, spend real money, send something you can’t take back, or break a rule you set, <span class="mk mk-h g pr">it asks</span>. If it’s small and easy to undo, it just does it.</li><li><strong>Take a course.</strong> BlueDot has a free one that takes <a href="https://bluedot.org/courses/future-of-ai">90 minutes</a>, no technical background needed. After that, do <a href="https://bluedot.org/courses/agi-strategy">AGI Strategy</a>. The five-day version starts January 11, and you’d apply by January 3. The five-week one starts February 1, and you’d apply by January 24.</li><li><strong>Lift up somebody who does this work.</strong> We look up to firefighters and astronauts. I’d like people to see AI safety researchers that way. They’re the ones working on a <span class="mk mk-h pr">future that’s safe for our children</span>. If you’re angry about AI, that’s a good place to put the energy.</li><li><strong>Try to break <a href="/alignment-algorithm/">my rule</a>.</strong> If you can find a case where it <span class="mk mk-u pr">picks the wrong step</span>, that’s the most useful thing you could send me.</li></ol>
+<p>I think AI safety is the <span class="mk mk-h pr">most important topic of our time</span>, and it’s difficult to imagine a more worthwhile place to put your time and talent. I’d be glad to have more people working on it with me. If you start on one of these, tell me which one. I’m <a href="https://x.com/EricBuess">@EricBuess</a> on X.</p></div>
+</article>
+</section>
+</main>
+<footer class="foot"><div class="ridge" aria-hidden="true"></div>
+<div class="ends">
+<div class="end b">
+<a class="top" href="/"><b>asi.blue</b><span>Different models, defending together.</span></a>
+<ul>
+<li><a href="/contractors/">ASI.contractors</a></li>
+<li><a href="/agi-strategy/">AGI Strategy plan</a></li>
+<li><a href="/alignment-algorithm/">The Alignment Algorithm</a></li>
+<li><a href="/alignment-hypothesis/">The Alignment Hypothesis</a></li>
+<li><a href="/open-weights/">Open weights</a></li>
+<li><a href="/alignmentist/" aria-current="page">Becoming an Alignmentist</a></li>
+</ul>
+</div>
+<div class="end r">
+<a class="top" href="https://asi.red/"><b>asi.red</b><span>Different models, attacking together.</span></a>
+</div>
+<div class="end e">
+<a class="top" href="https://ericbuess.com/"><b>ericbuess.com</b><span>Who I am and how I build.</span></a>
+<ul>
+<li><a href="https://x.com/EricBuess">@EricBuess on X</a></li>
+<li><a href="https://si.build/">si.build</a></li>
+</ul>
+<p>Older</p>
+<ul>
+<li><a href="/proposal-asi-contractors/">The first short version of ASI.contractors</a></li>
+<li><a href="/proposal-installed-protection/">My answer to Logan Graham</a></li>
+</ul>
+</div>
+</div>
+
+<p>Free to use with credit to Eric Buess. <a href="https://github.com/ericbuess/asi.blue-and-asi.red/blob/main/LICENSE">License</a>.</p>
+</footer>
+</div>
+<script src="/lib/live-theme/lib/rough.js?v=62dff76315" defer></script>
+<script src="/lib/live-theme/lib/rough-notation.iife.js?v=62dff76315" defer></script>
+<script src="/lib/live-theme/notes.js?v=9b324191bf" defer></script>
+</body>
+</html>

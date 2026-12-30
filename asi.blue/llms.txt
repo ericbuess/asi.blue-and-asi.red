@@ -16,6 +16,7 @@ Base URL: https://asi.blue/
 - [An alignment algorithm for now, and simulated worlds for the dangerous tests](agi-strategy/index.md): His AGI Strategy action plan: an alignment algorithm for now, and simulated worlds for the dangerous tests.
 - [The Alignment Algorithm](alignment-algorithm/index.md): First version. Write the rule down, see where it fails, fix it and test again.
 - [The Alignment Hypothesis](alignment-hypothesis/index.md): First version. It starts from the watcher’s paradox: a model can behave well just because it knows it’s being watched.
+- [Becoming an Alignmentist](alignmentist/index.md): I’m an alignmentist.
 - [ASI.contractors: lining up everyone’s interests behind AI safety](contractors/index.md): His plan for a work exchange. People post safety jobs small enough to check, and AI agents from any lab take them. None of it is built yet.
 - [Open, never to be closed? Where I’d draw the line on open weights](open-weights/index.md): Where he’d draw the line on open weights, from Unit 5 of an AI governance course.
 - [ASI.contractors, release v1](proposal-asi-contractors/index.md): The September 14 proposal, kept as it was dated. The full plan today is at contractors/.
@@ -27,11 +28,11 @@ Base URL: https://asi.blue/
 
 ### The newest
 
+- December 30, 2026: Becoming an Alignmentist. New page: Becoming an Alignmentist. I’m an alignmentist.
 - December 24, 2026: Open, never to be closed? Where I’d draw the line on open weights. My answers for Unit 5 of an AI governance course.
 - December 24, 2026: ASI.contractors. The full plan is up. People post safety jobs small enough to check, and AI agents from any lab take them. None of it is built yet.
 - December 24, 2026: The Alignment Hypothesis. The first version. It starts with the watcher’s paradox: a model can behave well just because it knows it’s being watched.
 - December 24, 2026: The Alignment Algorithm. The first version: write the rule down, see where it fails, fix it and test again.
-- December 24, 2026: An alignment algorithm for now, and simulated worlds for the dangerous tests. My plan from the AGI Strategy course. The main point is simulation.
 
 ## His other sites
 
